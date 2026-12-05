@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-12-05",
+  "sources": [
+    "VuHoangAnh2110"
+  ],
+  "items": [
+    {
+      "type": "RepoUpdate",
+      "repo": "VuHoangAnh2110/VuHoangAnh2110",
+      "url": "https://github.com/VuHoangAnh2110/VuHoangAnh2110",
+      "detail": "Config files for my GitHub profile.",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "WatchEvent",
+      "repo": "open-jarvis/OpenJarvis",
+      "url": "https://github.com/open-jarvis/OpenJarvis",
+      "detail": "Starred repository",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "RepoUpdate",
+      "repo": "VuHoangAnh2110/CNPM",
+      "url": "https://github.com/VuHoangAnh2110/CNPM",
+      "detail": "[C#] Bài tập môn thiết kế phần mềm",
+      "date": "2026-05-10"
+    },
+    {
+      "type": "RepoUpdate",
+      "repo": "VuHoangAnh2110/LapTrinhMang",
+      "url": "https://github.com/VuHoangAnh2110/LapTrinhMang",
+      "detail": "[Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực…",
+      "date": "2025-11-10"
+    },
+    {
+      "type": "RepoUpdate",
+      "repo": "VuHoangAnh2110/btl_android_nc",
+      "url": "https://github.com/VuHoangAnh2110/btl_android_nc",
+      "detail": "[Dart] Bài tập lớn môn Lập trình Android nâng cao",
+      "date": "2025-05-07"
+    }
+  ]
+}

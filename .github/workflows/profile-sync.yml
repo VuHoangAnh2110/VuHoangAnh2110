@@ -1,0 +1,56 @@
+name: Sync Live Activity & Rebuild i18n Profile
+
+on:
+  # Sync live activity daily at 02:00 UTC
+  schedule:
+    - cron: '0 2 * * *'
+
+  # Allow manual execution from the Actions tab
+  workflow_dispatch:
+
+  # Auto-rebuild SVGs and all 4 READMEs whenever config, translations, or scripts change
+  push:
+    branches:
+      - main
+    paths:
+      - 'config/**'
+      - 'i18n/**'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    name: Fetch Activity & Build Profile Assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch recent GitHub activity (@VuHoangAnh2110)
+        run: node scripts/fetch-activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build custom HUD SVGs and 4 localized READMEs
+        run: node scripts/build-profile.mjs
+
+      - name: Commit and push updated profile if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ assets/ README*.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ assets/ README.md README.vi.md README.ja.md README.zh-CN.md
+            git commit -m "chore(profile): sync live activity & rebuild i18n assets"
+            git push
+          else
+            echo "No profile changes detected."
+          fi

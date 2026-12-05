@@ -1,12 +1,14 @@
+<!-- AUTO-GENERATED FILE: Edit config/profile.json or i18n/en.json and run: node scripts/build-profile.mjs -->
+
 <div align="center">
 
-<!-- ======================== 1. HEADER BANNER & DYNAMIC INTRO ======================== -->
+<!-- ======================== 1. CUSTOM CYBERPUNK HUD HEADER & INTRO ======================== -->
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E2430,100:0B3B3C&height=210&section=header&text=V%C5%A9%20Ho%C3%A0ng%20Anh&fontSize=46&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=%40VuHoangAnh2110%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20System%20Operations&descAlignY=62"
-  width="100%"
-  alt="Vũ Hoàng Anh — @VuHoangAnh2110 Header Banner"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-en-light.svg" />
+  <img src="./assets/header-en-dark.svg" width="100%" alt="Vũ Hoàng Anh — @VuHoangAnh2110 Cyberpunk HUD Header" />
+</picture>
 
 <!-- Language Switcher HUD -->
 <p align="center">
@@ -17,13 +19,8 @@
 </p>
 
 <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=Full-Stack+Web+%26+Mobile+Engineer+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);System+Operations+%40+FPT+Software+Academy+(FSPA);Institutional+Web+Systems+(HOU)+%26+Open-Data+Builder+%40+MFitHou;Creative+UI%2C+WebGL+%2F+3D+%26+AI+Agent+Workflow+Tooling"
-    alt="Dynamic role typing banner"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=Full-Stack+Web+%26+Mobile+Engineer+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);System+Operations+%40+FPT+Software+Academy+(FSPA);Institutional+Web+Systems+(HOU)+%26+Open-Data+Builder+%40+MFitHou;Creative+UI%2C+WebGL+%2F+3D+%26+AI+Agent+Workflow+Tooling" alt="Dynamic role typing banner" />
 </a>
-
-<br />
 
 <p align="center">
   <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
@@ -46,28 +43,28 @@
   </a>
 </p>
 
+<!-- Currently Building / Live Status Pill -->
+<p align="center">
+  <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/CURRENTLY-System%20Ops%20%40%20FSPA%20%E2%80%A2%20AI%20Agent%20Tooling%20%26%20Open--Data-0D1117?style=flat-square&logo=statuspage&logoColor=4ADE80&labelColor=161B22" alt="Current status and focus" />
+  </a>
+</p>
+
 </div>
 
 ---
 
-<!-- ======================== 2. INTERACTIVE SYSTEM SPEC ======================== -->
+<!-- ======================== 2. CUSTOM NEOFETCH TERMINAL CARD ======================== -->
 
 ## `>_` System Spec · `whoami.sh`
 
-```text
-vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch
-
-   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
-   ║ \\    //  ||   || ║   ───────────────────────────────────────────────────────────────────────────────────────
-   ║  \\  //   ||===|| ║   IDENTITY      : Vũ Hoàng Anh (@VuHoangAnh2110) — Hanoi, Vietnam [He/Him]
-   ║   \\//    ||   || ║   CURRENT ROLE  : System Operations @ FPT Software Academy (FSPA)
-   ╠═══════════════════╣   ORGANIZATIONS : MFitHou (FIT-HOU · NestJS & Open Linked Data — OLP PMNM 2025)
-   ║   //\\    2 1 1 0 ║   REAL SYSTEMS  : HOU Diploma (CI4) · Learning Citizen (Phalcon) · Course Exemption (CI3)
-   ║  //==\\   ─────── ║   CORE FOCUS    : Full-Stack Web & Mobile · System & Cloud Ops · Creative UI & AI Tooling
-   ║ //    \\  SYS.OPS ║   ENVIRONMENT   : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
-   ╚═══════════════════╝   PHILOSOPHY    : Clean Git histories, modular architecture & performance-conscious craft
-   [ONLINE]  VHA // 2110   MOTTO         : Turning coffee into code — data is the new energy of the digital world
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/whoami-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/whoami-en-light.svg" />
+    <img src="./assets/whoami-en-dark.svg" width="100%" alt="Interactive System Spec Terminal Card — whoami.sh" />
+  </picture>
+</div>
 
 ---
 
@@ -80,9 +77,9 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch
 | **Frontend, Mobile & CMS** | <img src="https://skillicons.dev/icons?i=html&theme=dark" height="38" alt="HTML5" title="HTML5 — Semantic Web Markup" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" height="38" alt="CSS3" title="CSS3 — Responsive Styling & Layouts" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="38" alt="JavaScript" title="JavaScript — ESNext & Web Interactivity" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="38" alt="TypeScript" title="TypeScript — Type-Safe Full-Stack Development" /> <img src="https://skillicons.dev/icons?i=vue&theme=dark" height="38" alt="Vue 3" title="Vue 3 — Reactive SPA & Multi-Theme UI (hoanganh-dev.vercel.app)" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="38" alt="Tailwind CSS" title="Tailwind CSS — Utility-First Design Systems" /> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="38" alt="Three.js / WebGL" title="Three.js / WebGL — Interactive 3D Web Experiences" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="38" alt="Vite" title="Vite — Next-Gen Frontend Build Tooling" /> <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="38" alt="Flutter" title="Flutter — Cross-Platform Mobile Applications" /> <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="38" alt="WordPress" title="WordPress — CMS, Landing Pages & Custom Plugins" /> |
 | **Backend, Frameworks & Data** | <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" title="PHP — Server-Side Web Engineering" /> <img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="38" alt="Laravel" title="Laravel — Modern PHP Full-Stack Framework" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" height="38" alt="CodeIgniter 3 & 4" title="CodeIgniter 3 & 4 — HOU Diploma Lookup (CI4) & Course Exemption (CI3)" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg" height="38" alt="Phalcon" title="Phalcon — Learning Citizen Platform (Công dân học tập)" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" title="C# — Object-Oriented Backend Engineering" /> <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt="ASP.NET Core" title="ASP.NET Core (.NET) — Scalable Web APIs & Enterprise Apps" /> <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="38" alt="NestJS" title="NestJS — MFitHou Open-Data Backend (OLP PMNM 2025)" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" title="MySQL — Relational Database Design & Optimization" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="38" alt="RESTful APIs / Postman" title="Postman — RESTful API Testing & Documentation" /> |
 | **System Ops, DevOps & CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — Cross-Platform System Operations" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — Linux Shell Scripting & Automation" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Windows Automation & Ops Tooling" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — Clean Branching & Version Control" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — CI/CD & Workflow Automation" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — Edge & Serverless Deployments" /> |
-| **AI Workflows & Custom Tooling** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — Primary Polyglot Code Editor" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET & C# Engineering IDE" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — Open-Source & Team Collaboration (MFitHou)" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — Project-Scoped AI Agent Workflows" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE & Theme Skill" title="Antigravity IDE — Custom Theme Customization (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — Automated Code Quality & Security Auditing" /> |
+| **AI Workflows & Custom Tooling** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — Primary Polyglot Code Editor" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET & C# Engineering IDE" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — Open-Source & Team Collaboration (MFitHou)" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — Project-Scoped AI Agent Workflows" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE" title="Antigravity IDE — Custom Theme Customization (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — Automated Code Quality & Security Auditing" /> |
 
-<p align="right"><sub>💡 <em>Hover over any icon or badge to view details &amp; project context · Also contributing at <a href="https://github.com/MFitHou">MFitHou</a></em></sub></p>
+<p align="right"><sub>💡 <em>Hover over any icon or badge for details · Also contributing at <a href="https://github.com/MFitHou">MFitHou</a></em></sub></p>
 
 ---
 
@@ -94,52 +91,23 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A"
-    />
-    <img
-      height="172"
-      alt="Vũ Hoàng Anh's GitHub Stats"
-      src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A" />
+    <img height="172" alt="Vũ Hoàng Anh's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
   </picture>
   &nbsp;
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E"
-    />
-    <img
-      height="172"
-      alt="Top Languages across all repositories"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E" />
+    <img height="172" alt="Top Languages across all repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E"
-    />
-    <img
-      alt="GitHub Contribution Streak"
-      src="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E" />
+    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=VuHoangAnh2110&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
   </picture>
 </p>
 
@@ -147,38 +115,51 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch
 
 ---
 
-<!-- ======================== 5. CONTRIBUTION SNAKE & FOOTER ======================== -->
+<!-- ======================== 5. CONTRIBUTION & LIVE TELEMETRY ======================== -->
 
-## `03 //` Contribution Telemetry
+## `03 //` Contribution & Live Telemetry
 
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Grid Snake Animation"
-    src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<br />
+</div>
 
-<sub><code>$ exit 0 // Crafted with clean architecture, modular systems &amp; plenty of coffee.</code></sub>
+<details>
+  <summary><strong>🧊 Expand 3D Isometric Contribution Calendar</strong></summary>
+  <br />
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-green-animate.svg" />
+      <img alt="3D Isometric GitHub Contribution Graph" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" width="100%" />
+    </picture>
+  </div>
+</details>
 
-<br /><br />
+<details>
+  <summary><strong>⚡ Expand Live Activity Feed (@VuHoangAnh2110)</strong></summary>
+  <br />
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3B3C,50:0E2430,100:0D1117&height=115&section=footer&text=EOF%20%2F%2F%20Turning%20coffee%20into%20clean%2C%20modular%20systems.&fontSize=15&fontColor=00F5D4&fontAlignY=66"
-  width="100%"
-  alt="Terminal sign-off footer banner"
-/>
+| Event | Repository | Details | Date |
+| :--- | :--- | :--- | :---: |
+| `Updated` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | Config files for my GitHub profile. | `2026-12-05` |
+| `Starred` | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | Starred repository | `2026-12-05` |
+| `Updated` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
+| `Updated` | [VuHoangAnh2110/LapTrinhMang](https://github.com/VuHoangAnh2110/LapTrinhMang) | [Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực… | `2025-11-10` |
+| `Updated` | [VuHoangAnh2110/btl_android_nc](https://github.com/VuHoangAnh2110/btl_android_nc) | [Dart] Bài tập lớn môn Lập trình Android nâng cao | `2025-05-07` |
 
+<sub>🔄 Auto-synced via GitHub Actions · <code>2026-12-05</code></sub>
+
+</details>
+
+---
+
+<div align="center">
+  <sub><code>$ exit 0 // Crafted with clean architecture, modular systems & plenty of coffee.</code></sub><br />
+  <sub><em>Built via i18n profile generator (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>

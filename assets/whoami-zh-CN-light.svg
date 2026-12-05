@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 364" width="1100" height="364" role="img" aria-label="交互式系统规格终端卡片 — whoami.sh">
+  <defs>
+    <linearGradient id="termDiv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="55%" stop-color="#15803D" />
+      <stop offset="100%" stop-color="#15803D" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="emblemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#15803D" />
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="1096" height="360" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .ui { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans JP', 'Microsoft YaHei', Roboto, Helvetica, Arial, sans-serif; }
+    .pulse { animation: statusPulse 2.2s ease-in-out infinite; }
+    .blink { animation: cursorBlink 1.1s steps(1) infinite; }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes cursorBlink {
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal window body -->
+  <g clip-path="url(#termClip)">
+    <rect x="2" y="2" width="1096" height="360" fill="#FFFFFF" />
+    <!-- Titlebar chrome -->
+    <rect x="2" y="2" width="1096" height="36" fill="#F1F5F9" />
+    <line x1="2" y1="38" x2="1098" y2="38" stroke="#99F6E4" stroke-width="1" />
+  </g>
+  <rect x="2" y="2" width="1096" height="360" rx="12" fill="none" stroke="#99F6E4" stroke-width="1.5" />
+
+  <!-- Traffic light controls -->
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56" />
+  <circle cx="44" cy="20" r="5.5" fill="#FFBD2E" />
+  <circle cx="64" cy="20" r="5.5" fill="#27C93F" />
+
+  <!-- Centered terminal path -->
+  <text x="550" y="24" text-anchor="middle" class="mono" font-size="12" fill="#64748B">vuhoanganh@hoanganh-dev: ~/whoami.sh --neofetch --lang=zh-CN</text>
+
+  <!-- Top-right ONLINE pill -->
+  <rect x="998" y="10" width="84" height="20" rx="10" fill="#CCFBF1" stroke="#99F6E4" stroke-width="1" />
+  <circle class="pulse" cx="1014" cy="20" r="4" fill="#15803D" />
+  <text x="1025" y="24" class="mono" font-size="10.5" font-weight="700" fill="#15803D">ONLINE</text>
+
+  <!-- Left HUD Emblem Panel -->
+  <rect x="24" y="56" width="234" height="288" rx="10" fill="#F8FAFC" stroke="#99F6E4" stroke-width="1" />
+
+  <!-- Geometric VHA // 2110 Vector Crest -->
+  <polygon points="141,76 205,112 205,184 141,220 77,184 77,112" fill="none" stroke="url(#emblemGrad)" stroke-width="2" />
+  <polygon points="141,85 197,117 197,179 141,211 85,179 85,117" fill="none" stroke="#99F6E4" stroke-width="1" stroke-dasharray="4 3" />
+  <!-- Monogram VHA -->
+  <text x="141" y="148" text-anchor="middle" class="mono" font-size="30" font-weight="800" fill="#0D9488" letter-spacing="3">VHA</text>
+  <line x1="101" y1="158" x2="181" y2="158" stroke="url(#emblemGrad)" stroke-width="1.8" />
+  <text x="141" y="177" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#15803D" letter-spacing="4">2110</text>
+  <text x="141" y="196" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.6">SYS.OPS // FSPA</text>
+
+  <!-- Metadata + Neofetch Palette Swatches -->
+  <text x="141" y="246" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1E293B">CYBER-HUD // v3.0</text>
+  <text x="141" y="263" text-anchor="middle" class="mono" font-size="10" fill="#64748B">VI · EN · JA · ZH-CN</text>
+  <g>
+    <rect x="44" y="274" width="18" height="10" rx="2.5" fill="#CBD5E1" />
+    <rect x="68" y="274" width="18" height="10" rx="2.5" fill="#94A3B8" />
+    <rect x="92" y="274" width="18" height="10" rx="2.5" fill="#00F5D4" />
+    <rect x="116" y="274" width="18" height="10" rx="2.5" fill="#4ADE80" />
+    <rect x="140" y="274" width="18" height="10" rx="2.5" fill="#38BDF8" />
+    <rect x="164" y="274" width="18" height="10" rx="2.5" fill="#A78BFA" />
+    <rect x="188" y="274" width="18" height="10" rx="2.5" fill="#F59E0B" />
+    <rect x="212" y="274" width="18" height="10" rx="2.5" fill="#0F172A" />
+  </g>
+  <text x="141" y="314" text-anchor="middle" class="mono" font-size="10" fill="#0D9488">@VuHoangAnh2110</text>
+  <text x="141" y="330" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">hoanganh-dev.vercel.app</text>
+
+  <!-- Right Telemetry Readout -->
+  <text x="286" y="75" class="mono" font-size="15.5" font-weight="700">
+    <tspan fill="#0D9488">VuHoangAnh2110</tspan><tspan fill="#64748B">@</tspan><tspan fill="#15803D">hoanganh-dev</tspan>
+  </text>
+  <rect x="286" y="85" width="786" height="2" rx="1" fill="url(#termDiv)" />
+
+  <text x="286" y="114" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">身份</text>
+  <text x="404" y="114" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="114" class="ui" font-size="13" fill="#1E293B">Vũ Hoàng Anh (@VuHoangAnh2110) — 越南河内 [He/Him]</text>
+  <text x="286" y="139" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">职位</text>
+  <text x="404" y="139" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="139" class="ui" font-size="13" fill="#1E293B">System Operations @ FPT Software Academy (FSPA)</text>
+  <text x="286" y="164" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">组织</text>
+  <text x="404" y="164" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="164" class="ui" font-size="13" fill="#1E293B">MFitHou (FIT-HOU · NestJS &amp; 开放关联数据 — OLP PMNM 2025)</text>
+  <text x="286" y="189" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">实际系统</text>
+  <text x="404" y="189" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="189" class="ui" font-size="13" fill="#1E293B">HOU 学历查询系统 (CI4) · 学习型公民平台 (Phalcon) · 免修课程审核 (CI3)</text>
+  <text x="286" y="214" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">核心方向</text>
+  <text x="404" y="214" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="214" class="ui" font-size="13" fill="#1E293B">全栈 Web 与移动开发 · 系统与云运维 · 创意 UI 与 AI 工具链</text>
+  <text x="286" y="239" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">开发环境</text>
+  <text x="404" y="239" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="239" class="ui" font-size="13" fill="#1E293B">Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE</text>
+  <text x="286" y="264" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">工程理念</text>
+  <text x="404" y="264" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="264" class="ui" font-size="13" fill="#1E293B">整洁的 Git 提交历史、模块化架构与性能优先的工程实践</text>
+  <text x="286" y="289" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">座右铭</text>
+  <text x="404" y="289" class="mono" font-size="12.5" fill="#64748B">:</text>
+  <text x="420" y="289" class="ui" font-size="13" fill="#1E293B">将咖啡转化为代码 — 数据是数字时代的新能源</text>
+
+  <!-- Bottom Live Status / Currently Building bar (#6) -->
+  <rect x="286" y="308" width="786" height="36" rx="7" fill="#CCFBF1" stroke="#99F6E4" stroke-width="1" />
+  <text x="302" y="330" class="mono" font-size="12" font-weight="700" fill="#15803D">$ status --now ▸</text>
+  <text x="430" y="330" class="ui" font-size="12.5" font-weight="600" fill="#1E293B">FSPA 系统运维自动化 · 打造 AI Agent 技能与多主题 Web 体验</text>
+  <rect class="blink" x="1052" y="319" width="8" height="14" rx="1.5" fill="#0D9488" />
+</svg>

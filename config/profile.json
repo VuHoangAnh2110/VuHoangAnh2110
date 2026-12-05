@@ -1,0 +1,171 @@
+{
+  "username": "VuHoangAnh2110",
+  "repo": "VuHoangAnh2110/VuHoangAnh2110",
+  "displayName": "Vũ Hoàng Anh",
+  "terminalHost": "hoanganh-dev",
+  "locationCoords": "21.03°N 105.85°E",
+  "portfolioUrl": "https://hoanganh-dev.vercel.app/",
+  "org": {
+    "name": "MFitHou",
+    "url": "https://github.com/MFitHou"
+  },
+  "currentlyBuilding": {
+    "badgeLabel": "BUILDING",
+    "url": "https://hoanganh-dev.vercel.app/",
+    "updatedAt": "2026-12"
+  },
+  "socials": [
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "value": "hoanganh--dev",
+      "url": "https://hoanganh-dev.vercel.app/",
+      "logo": "vercel",
+      "logoColor": "00F5D4",
+      "alt": "Portfolio"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "value": "hoanganh--v24",
+      "url": "https://www.linkedin.com/in/hoanganh-v24",
+      "customLogo": "data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjVENCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D",
+      "alt": "LinkedIn"
+    },
+    {
+      "id": "gmail",
+      "label": "Gmail",
+      "value": "vhanh2k4",
+      "url": "mailto:vhanh2k4@gmail.com",
+      "logo": "gmail",
+      "logoColor": "4ADE80",
+      "alt": "Gmail"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "value": "vu.hoang.anh.2110",
+      "url": "https://www.facebook.com/vu.hoang.anh.2110",
+      "logo": "facebook",
+      "logoColor": "00F5D4",
+      "alt": "Facebook"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "value": "__vanh.2110",
+      "url": "https://www.instagram.com/_vanh.2110",
+      "logo": "instagram",
+      "logoColor": "4ADE80",
+      "alt": "Instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "VuHoangAnh2110",
+      "url": "https://github.com/VuHoangAnh2110",
+      "logo": "github",
+      "logoColor": "00F5D4",
+      "alt": "GitHub"
+    }
+  ],
+  "languages": [
+    {
+      "code": "vi",
+      "badgeCode": "VI",
+      "badgeName": "Ti%E1%BA%BFng%20Vi%E1%BB%87t",
+      "nativeName": "Tiếng Việt",
+      "file": "README.vi.md",
+      "url": "https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.vi.md",
+      "statsLocale": "vi",
+      "streakLocale": "vi",
+      "typingFont": "JetBrains+Mono"
+    },
+    {
+      "code": "en",
+      "badgeCode": "EN",
+      "badgeName": "English",
+      "nativeName": "English",
+      "file": "README.md",
+      "url": "https://github.com/VuHoangAnh2110",
+      "statsLocale": "",
+      "streakLocale": "",
+      "typingFont": "JetBrains+Mono"
+    },
+    {
+      "code": "ja",
+      "badgeCode": "JA",
+      "badgeName": "%E6%97%A5%E6%9C%AC%E8%AA%9E",
+      "nativeName": "日本語",
+      "file": "README.ja.md",
+      "url": "https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.ja.md",
+      "statsLocale": "ja",
+      "streakLocale": "ja",
+      "typingFont": "Noto+Sans+JP"
+    },
+    {
+      "code": "zh-CN",
+      "badgeCode": "ZH",
+      "badgeName": "%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87",
+      "nativeName": "简体中文",
+      "file": "README.zh-CN.md",
+      "url": "https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.zh-CN.md",
+      "statsLocale": "cn",
+      "streakLocale": "zh_Hans",
+      "typingFont": "Noto+Sans+SC"
+    }
+  ],
+  "techStack": [
+    {
+      "id": "frontend",
+      "items": [
+        { "id": "html", "alt": "HTML5", "src": "https://skillicons.dev/icons?i=html&theme=dark", "height": 38 },
+        { "id": "css", "alt": "CSS3", "src": "https://skillicons.dev/icons?i=css&theme=dark", "height": 38 },
+        { "id": "js", "alt": "JavaScript", "src": "https://skillicons.dev/icons?i=js&theme=dark", "height": 38 },
+        { "id": "ts", "alt": "TypeScript", "src": "https://skillicons.dev/icons?i=ts&theme=dark", "height": 38 },
+        { "id": "vue", "alt": "Vue 3", "src": "https://skillicons.dev/icons?i=vue&theme=dark", "height": 38 },
+        { "id": "tailwind", "alt": "Tailwind CSS", "src": "https://skillicons.dev/icons?i=tailwind&theme=dark", "height": 38 },
+        { "id": "threejs", "alt": "Three.js / WebGL", "src": "https://skillicons.dev/icons?i=threejs&theme=dark", "height": 38 },
+        { "id": "vite", "alt": "Vite", "src": "https://skillicons.dev/icons?i=vite&theme=dark", "height": 38 },
+        { "id": "flutter", "alt": "Flutter", "src": "https://skillicons.dev/icons?i=flutter&theme=dark", "height": 38 },
+        { "id": "wordpress", "alt": "WordPress", "src": "https://skillicons.dev/icons?i=wordpress&theme=dark", "height": 38 }
+      ]
+    },
+    {
+      "id": "backend",
+      "items": [
+        { "id": "php", "alt": "PHP", "src": "https://skillicons.dev/icons?i=php&theme=dark", "height": 38 },
+        { "id": "laravel", "alt": "Laravel", "src": "https://skillicons.dev/icons?i=laravel&theme=dark", "height": 38 },
+        { "id": "codeigniter", "alt": "CodeIgniter 3 & 4", "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg", "height": 38 },
+        { "id": "phalcon", "alt": "Phalcon", "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg", "height": 38 },
+        { "id": "cs", "alt": "C#", "src": "https://skillicons.dev/icons?i=cs&theme=dark", "height": 38 },
+        { "id": "dotnet", "alt": "ASP.NET Core", "src": "https://skillicons.dev/icons?i=dotnet&theme=dark", "height": 38 },
+        { "id": "nestjs", "alt": "NestJS", "src": "https://skillicons.dev/icons?i=nestjs&theme=dark", "height": 38 },
+        { "id": "mysql", "alt": "MySQL", "src": "https://skillicons.dev/icons?i=mysql&theme=dark", "height": 38 },
+        { "id": "postman", "alt": "RESTful APIs / Postman", "src": "https://skillicons.dev/icons?i=postman&theme=dark", "height": 38 }
+      ]
+    },
+    {
+      "id": "sysops",
+      "items": [
+        { "id": "linux", "alt": "Linux (WSL2)", "src": "https://skillicons.dev/icons?i=linux&theme=dark", "height": 38 },
+        { "id": "bash", "alt": "Bash", "src": "https://skillicons.dev/icons?i=bash&theme=dark", "height": 38 },
+        { "id": "powershell", "alt": "PowerShell", "src": "https://skillicons.dev/icons?i=powershell&theme=dark", "height": 38 },
+        { "id": "git", "alt": "Git", "src": "https://skillicons.dev/icons?i=git&theme=dark", "height": 38 },
+        { "id": "githubactions", "alt": "GitHub Actions", "src": "https://skillicons.dev/icons?i=githubactions&theme=dark", "height": 38 },
+        { "id": "vercel", "alt": "Vercel", "src": "https://skillicons.dev/icons?i=vercel&theme=dark", "height": 38 }
+      ]
+    },
+    {
+      "id": "tooling",
+      "items": [
+        { "id": "vscode", "alt": "VS Code", "src": "https://skillicons.dev/icons?i=vscode&theme=dark", "height": 38 },
+        { "id": "visualstudio", "alt": "Visual Studio", "src": "https://skillicons.dev/icons?i=visualstudio&theme=dark", "height": 38 },
+        { "id": "github", "alt": "GitHub & MFitHou", "src": "https://skillicons.dev/icons?i=github&theme=dark", "height": 38 },
+        { "id": "skillmd", "alt": "Agent Skills (SKILL.md)", "src": "https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4", "height": 34 },
+        { "id": "antigravity", "alt": "Antigravity IDE", "src": "https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4", "height": 34 },
+        { "id": "devsecops", "alt": "DevSecOps", "src": "https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80", "height": 34 }
+      ]
+    }
+  ]
+}

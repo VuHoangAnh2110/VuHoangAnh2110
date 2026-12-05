@@ -1,0 +1,113 @@
+{
+  "code": "zh-CN",
+  "header": {
+    "subtitle": "全栈工程师 • 系统运维 • 开放数据开发者",
+    "nodeTag": "FULL-STACK · SYS.OPS · OPEN-DATA",
+    "locationTag": "越南 · 河内",
+    "alt": "Vũ Hoàng Anh — @VuHoangAnh2110 赛博朋克 HUD 顶部横幅"
+  },
+  "typingLines": [
+    "全栈 Web 与移动工程师 (PHP • .NET • TypeScript • Flutter)",
+    "系统运维 @ FPT Software Academy (FSPA)",
+    "高校业务系统 (HOU) 与开放数据项目 @ MFitHou",
+    "创意 UI、WebGL / 3D 与 AI Agent 工作流工具链"
+  ],
+  "typingAlt": "动态打字标题",
+  "status": {
+    "badgeLabel": "当前聚焦",
+    "badgeValue": "System Ops @ FSPA • AI Agent 工具链与开放数据",
+    "terminalText": "FSPA 系统运维自动化 · 打造 AI Agent 技能与多主题 Web 体验",
+    "alt": "当前状态与聚焦方向"
+  },
+  "sections": {
+    "whoami": "系统规格 · `whoami.sh`",
+    "techStack": "技术栈与工具矩阵",
+    "analytics": "全账号 GitHub 数据统计",
+    "telemetry": "贡献遥测与实时动态"
+  },
+  "whoami": {
+    "alt": "交互式系统规格终端卡片 — whoami.sh",
+    "onlineLabel": "ONLINE",
+    "rows": [
+      { "key": "身份", "value": "Vũ Hoàng Anh (@VuHoangAnh2110) — 越南河内 [He/Him]" },
+      { "key": "职位", "value": "System Operations @ FPT Software Academy (FSPA)" },
+      { "key": "组织", "value": "MFitHou (FIT-HOU · NestJS & 开放关联数据 — OLP PMNM 2025)" },
+      { "key": "实际系统", "value": "HOU 学历查询系统 (CI4) · 学习型公民平台 (Phalcon) · 免修课程审核 (CI3)" },
+      { "key": "核心方向", "value": "全栈 Web 与移动开发 · 系统与云运维 · 创意 UI 与 AI 工具链" },
+      { "key": "开发环境", "value": "Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE" },
+      { "key": "工程理念", "value": "整洁的 Git 提交历史、模块化架构与性能优先的工程实践" },
+      { "key": "座右铭", "value": "将咖啡转化为代码 — 数据是数字时代的新能源" }
+    ]
+  },
+  "techTable": {
+    "colDomain": "分层 / 领域",
+    "colStack": "技术生态",
+    "domains": {
+      "frontend": "前端、移动端与 CMS",
+      "backend": "后端、框架与数据层",
+      "sysops": "系统运维、DevOps 与 CLI",
+      "tooling": "AI 工作流与自定义工具"
+    },
+    "hoverHint": "将鼠标悬停在任意图标或徽章上即可查看详细说明 · 参与团队:",
+    "tooltips": {
+      "html": "HTML5 — 语义化网页标记标准",
+      "css": "CSS3 — 响应式布局与现代样式",
+      "js": "JavaScript — ESNext 与前端交互逻辑",
+      "ts": "TypeScript — 强类型全栈开发",
+      "vue": "Vue 3 — 响应式 SPA 与多主题 UI (hoanganh-dev.vercel.app)",
+      "tailwind": "Tailwind CSS — 原子化设计系统",
+      "threejs": "Three.js / WebGL — 交互式 3D 网页体验",
+      "vite": "Vite — 极速前端构建工具",
+      "flutter": "Flutter — 跨平台移动应用开发",
+      "wordpress": "WordPress — CMS 建站、着陆页与自定义插件",
+      "php": "PHP — 服务端 Web 开发核心技术",
+      "laravel": "Laravel — 现代 PHP 全栈框架",
+      "codeigniter": "CodeIgniter 3 & 4 — HOU 学历查询系统 (CI4) 与免修课程系统 (CI3)",
+      "phalcon": "Phalcon — 学习型公民平台 (Công dân học tập)",
+      "cs": "C# — 面向对象后端工程开发",
+      "dotnet": "ASP.NET Core (.NET) — 可扩展企业级 Web API",
+      "nestjs": "NestJS — MFitHou 开放数据后端服务 (OLP PMNM 2025)",
+      "mysql": "MySQL — 关系型数据库设计与查询优化",
+      "postman": "Postman — RESTful API 调试与接口文档",
+      "linux": "Linux (WSL2) — 跨平台系统运维环境",
+      "bash": "Bash — Linux Shell 脚本与自动化运维",
+      "powershell": "PowerShell — Windows 自动化与运维脚本",
+      "git": "Git — 规范分支与版本控制管理",
+      "githubactions": "GitHub Actions — CI/CD 自动化流水线",
+      "vercel": "Vercel — 边缘与无服务器部署平台",
+      "vscode": "VS Code — 主力多语言代码编辑器",
+      "visualstudio": "Visual Studio — .NET 与 C# 集成开发环境",
+      "github": "GitHub — 开源协作与 MFitHou 团队生态",
+      "skillmd": "Agent Skills (SKILL.md) — 项目级 AI Agent 工作流编排",
+      "antigravity": "Antigravity IDE — 自定义主题扩展 (antigravity-custom-theme-skill)",
+      "devsecops": "DevSecOps — 自动化代码质量与安全审计"
+    }
+  },
+  "analytics": {
+    "statsAlt": "Vũ Hoàng Anh 的 GitHub 统计",
+    "langsAlt": "全仓库常用编程语言分布",
+    "streakAlt": "GitHub 连续贡献记录"
+  },
+  "telemetry": {
+    "snakeAlt": "GitHub 贡献网格贪吃蛇动画",
+    "contrib3dSummary": "展开 3D 等距贡献日历",
+    "contrib3dAlt": "3D 等距 GitHub 贡献图",
+    "activitySummary": "展开实时 GitHub 动态 (@VuHoangAnh2110)",
+    "activityHeaders": ["动态", "仓库", "详情", "日期"],
+    "activitySynced": "通过 GitHub Actions 自动同步",
+    "eventLabels": {
+      "PushEvent": "推送",
+      "PullRequestEvent": "PR",
+      "CreateEvent": "创建",
+      "ReleaseEvent": "发布",
+      "IssuesEvent": "Issue",
+      "ForkEvent": "Fork",
+      "WatchEvent": "星标",
+      "RepoUpdate": "更新"
+    }
+  },
+  "footer": {
+    "signoff": "$ exit 0 // 以整洁架构、模块化系统与源源不断的咖啡匠心打造。",
+    "generatedNote": "通过 i18n 配置生成器自动构建 (config/profile.json + scripts/build-profile.mjs)"
+  }
+}

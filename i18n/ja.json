@@ -1,0 +1,113 @@
+{
+  "code": "ja",
+  "header": {
+    "subtitle": "フルスタック開発 • システム運用 • オープンデータ開発",
+    "nodeTag": "FULL-STACK · SYS.OPS · OPEN-DATA",
+    "locationTag": "ベトナム・ハノイ",
+    "alt": "Vũ Hoàng Anh — @VuHoangAnh2110 サイバーパンクHUDヘッダー"
+  },
+  "typingLines": [
+    "フルスタックWeb・モバイル開発 (PHP • .NET • TypeScript • Flutter)",
+    "システム運用 @ FPT Software Academy (FSPA)",
+    "大学向けWebシステム (HOU) & オープンデータ開発 @ MFitHou",
+    "クリエイティブUI・WebGL / 3D & AIエージェントツール設計"
+  ],
+  "typingAlt": "タイピングアニメーション紹介",
+  "status": {
+    "badgeLabel": "進行中",
+    "badgeValue": "System Ops @ FSPA • AIツール & オープンデータ",
+    "terminalText": "FSPAでの運用自動化 · AIエージェントスキル & マルチテーマWeb開発中",
+    "alt": "現在のステータスと注力領域"
+  },
+  "sections": {
+    "whoami": "システムスペック · `whoami.sh`",
+    "techStack": "技術スタック & ツールマトリクス",
+    "analytics": "アカウント全体の GitHub アナリティクス",
+    "telemetry": "コントリビューション & ライブ活動"
+  },
+  "whoami": {
+    "alt": "システムスペック・ターミナルカード — whoami.sh",
+    "onlineLabel": "ONLINE",
+    "rows": [
+      { "key": "IDENTITY", "value": "Vũ Hoàng Anh (@VuHoangAnh2110) — ベトナム・ハノイ [He/Him]" },
+      { "key": "ROLE", "value": "System Operations @ FPT Software Academy (FSPA)" },
+      { "key": "ORG", "value": "MFitHou (FIT-HOU · NestJS & オープンリンクトデータ — OLP PMNM 2025)" },
+      { "key": "SYSTEMS", "value": "HOU 学位照会 (CI4) · 生涯学習市民基盤 (Phalcon) · 単位免除審査 (CI3)" },
+      { "key": "FOCUS", "value": "フルスタックWeb・モバイル · システム運用 · クリエイティブUI & AI" },
+      { "key": "ENV", "value": "Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE" },
+      { "key": "PHILOSOPHY", "value": "クリーンなGit履歴、モジュラー設計、パフォーマンス重視の実装" },
+      { "key": "MOTTO", "value": "コーヒーをコードへ — データはデジタル時代の新たなエネルギー" }
+    ]
+  },
+  "techTable": {
+    "colDomain": "レイヤー / 領域",
+    "colStack": "技術エコシステム",
+    "domains": {
+      "frontend": "フロントエンド・モバイル・CMS",
+      "backend": "バックエンド・フレームワーク・データ",
+      "sysops": "システム運用・DevOps・CLI",
+      "tooling": "AI ワークフロー & カスタムツール"
+    },
+    "hoverHint": "各アイコン・バッジにカーソルを合わせると詳細が表示されます · 参画組織:",
+    "tooltips": {
+      "html": "HTML5 — セマンティックWebマークアップ",
+      "css": "CSS3 — レスポンシブ設計 & モダンスタイリング",
+      "js": "JavaScript — ESNext & Webインタラクション",
+      "ts": "TypeScript — 型安全なフルスタック開発",
+      "vue": "Vue 3 — リアクティブSPA & マルチテーマUI (hoanganh-dev.vercel.app)",
+      "tailwind": "Tailwind CSS — ユーティリティファーストUI設計",
+      "threejs": "Three.js / WebGL — インタラクティブ3D Web表現",
+      "vite": "Vite — 高速フロントエンドビルド環境",
+      "flutter": "Flutter — クロスプラットフォームモバイル開発",
+      "wordpress": "WordPress — CMS・LP構築・カスタムプラグイン",
+      "php": "PHP — サーバーサイドWeb開発",
+      "laravel": "Laravel — モダンPHPフルスタックフレームワーク",
+      "codeigniter": "CodeIgniter 3 & 4 — HOU 学位照会 (CI4) & 単位免除システム (CI3)",
+      "phalcon": "Phalcon — 生涯学習市民プラットフォーム (Công dân học tập)",
+      "cs": "C# — オブジェクト指向バックエンド開発",
+      "dotnet": "ASP.NET Core (.NET) — スケーラブルWeb API & 業務アプリ",
+      "nestjs": "NestJS — MFitHou オープンデータAPI (OLP PMNM 2025)",
+      "mysql": "MySQL — リレーショナルDB設計・クエリ最適化",
+      "postman": "Postman — REST API テスト & ドキュメント管理",
+      "linux": "Linux (WSL2) — クロスプラットフォーム運用環境",
+      "bash": "Bash — シェルスクリプト & Linux自動化",
+      "powershell": "PowerShell — Windows運用自動化スクリプト",
+      "git": "Git — クリーンなブランチ運用 & バージョン管理",
+      "githubactions": "GitHub Actions — CI/CD パイプライン自動化",
+      "vercel": "Vercel — エッジ & サーバーレスデプロイ",
+      "vscode": "VS Code — メインのマルチ言語コードエディタ",
+      "visualstudio": "Visual Studio — .NET & C# 開発用IDE",
+      "github": "GitHub — OSS & チーム開発 (MFitHou)",
+      "skillmd": "Agent Skills (SKILL.md) — プロジェクト特化型AIエージェントワークフロー",
+      "antigravity": "Antigravity IDE — カスタムテーマ拡張 (antigravity-custom-theme-skill)",
+      "devsecops": "DevSecOps — コード品質 & セキュリティ監査の自動化"
+    }
+  },
+  "analytics": {
+    "statsAlt": "Vũ Hoàng Anh の GitHub 統計",
+    "langsAlt": "全リポジトリの主要プログラミング言語",
+    "streakAlt": "GitHub コントリビューションストリーク"
+  },
+  "telemetry": {
+    "snakeAlt": "GitHub コントリビューショングリッド・スネークアニメーション",
+    "contrib3dSummary": "3D アイソメトリック・コントリビューションカレンダーを開く",
+    "contrib3dAlt": "3D アイソメトリック GitHub コントリビューショングラフ",
+    "activitySummary": "最新の GitHub ライブ活動を見る (@VuHoangAnh2110)",
+    "activityHeaders": ["種別", "リポジトリ", "詳細", "日付"],
+    "activitySynced": "GitHub Actions により自動同期",
+    "eventLabels": {
+      "PushEvent": "Push",
+      "PullRequestEvent": "PR",
+      "CreateEvent": "作成",
+      "ReleaseEvent": "リリース",
+      "IssuesEvent": "Issue",
+      "ForkEvent": "Fork",
+      "WatchEvent": "Star",
+      "RepoUpdate": "更新"
+    }
+  },
+  "footer": {
+    "signoff": "$ exit 0 // クリーンな設計、モジュラーなシステム、そしてたっぷりのコーヒーと共に。",
+    "generatedNote": "i18n ジェネレーターにより自動生成 (config/profile.json + scripts/build-profile.mjs)"
+  }
+}
