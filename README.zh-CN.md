@@ -54,96 +54,41 @@
 
 ## `>_` 系统规格 · `whoami.sh`
 
-```bash
-vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=zh-CN
+```text
+vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=zh-CN
 
-╭──────────────────────────────────────────────────────────────────────────
-│  SYSTEM TELEMETRY // VUHOANGANH2110.DEV
-├──────────────────────────────────────────────────────────────────────────
-│  IDENTITY      │  Vũ Hoàng Anh (@VuHoangAnh2110) — 越南河内 [He/Him]
-│  CURRENT ROLE  │  System Operations @ FPT Software Academy (FSPA)
-│  ORGANIZATIONS │  MFitHou (FIT-HOU) 贡献者 & 高校业务 Web 平台开发
-│  CORE FOCUS    │  全栈 Web 与移动开发 · 高校/机构业务系统 (HOU)
-│                │  系统与云运维 · 创意 UI 与 AI Agent 工具链
-│  STACK BREADTH │  PHP (Laravel, CI3/4, Phalcon) · ASP.NET Core · NestJS
-│                │  Vue 3 · TypeScript · Flutter · WordPress · MySQL
-│  ENVIRONMENT   │  Windows + WSL2 · PowerShell · VS Code · Visual Studio
-│                │  Antigravity IDE
-│  PHILOSOPHY    │  整洁的 Git 提交历史、模块化架构与性能优先的工程实践
-│  MOTTO         │  将咖啡转化为代码 — 数据是数字时代的新能源
-│  STATUS        │  [●] ONLINE — 持续深耕 Web、移动、运维与开放数据生态
-╰──────────────────────────────────────────────────────────────────────────
+   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
+   ║ \\    //  ||   || ║   ───────────────────────────────────────────────────────────────────────────────────────
+   ║  \\  //   ||===|| ║   IDENTITY      : Vũ Hoàng Anh (@VuHoangAnh2110) — 越南河内 [He/Him]
+   ║   \\//    ||   || ║   CURRENT ROLE  : System Operations @ FPT Software Academy (FSPA)
+   ╠═══════════════════╣   ORGANIZATIONS : MFitHou (FIT-HOU · NestJS & 开放关联数据 — OLP PMNM 2025)
+   ║   //\\    2 1 1 0 ║   REAL SYSTEMS  : HOU 学历查询系统 (CI4) · 学习型公民平台 (Phalcon) · 免修课程审核 (CI3)
+   ║  //==\\   ─────── ║   CORE FOCUS    : 全栈 Web 与移动开发 · 系统与云运维 · 创意 UI 与 AI 工具链
+   ║ //    \\  SYS.OPS ║   ENVIRONMENT   : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
+   ╚═══════════════════╝   PHILOSOPHY    : 整洁的 Git 提交历史、模块化架构与性能优先的工程实践
+   [ONLINE]  VHA // 2110   MOTTO         : 将咖啡转化为代码 — 数据是数字时代的新能源
 ```
 
 ---
 
-<!-- ======================== 3. 全栈技术栈与工具矩阵 ======================== -->
+<!-- ======================== 3. 技术栈与工具矩阵 ======================== -->
 
-## `01 //` 全景技术栈与工具矩阵
+## `01 //` 技术栈与工具矩阵
 
-| 分层 / 领域 | 核心技术与生态 |
+| 分层 / 领域 | 技术生态 |
 | :--- | :--- |
-| **前端、移动端与 CMS** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,tailwind,threejs,vite,flutter,wordpress&theme=dark" height="36" alt="前端、移动端与 CMS 图标" /><br />`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `Vue 3` · `Tailwind CSS` · `Three.js / WebGL` · `Vite` · `Flutter` · `WordPress` |
-| **后端、框架与数据层** | <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,nestjs,mysql,postman&theme=dark" height="36" alt="后端、框架与数据层图标" /><br />`PHP` · `Laravel` · `CodeIgniter 3 & 4` · `Phalcon` · `C#` · `ASP.NET Core` · `NestJS` · `MySQL` · `RESTful APIs` |
-| **系统运维、DevOps 与 CLI** | <img src="https://skillicons.dev/icons?i=linux,bash,powershell,git,githubactions,vercel&theme=dark" height="36" alt="运维与 DevOps 图标" /><br />`Linux (WSL2)` · `Bash` · `PowerShell` · `Git` · `GitHub Actions` · `Vercel` |
-| **AI 工作流与自定义工具** | <img src="https://skillicons.dev/icons?i=vscode,visualstudio,md,github&theme=dark" height="36" alt="AI 工作流与 IDE 工具图标" /><br />`Agent Skills (SKILL.md)` · `IDE 主题定制 (antigravity-custom-theme-skill)` · `DevSecOps 安全审计` · `Antigravity IDE` |
+| **前端、移动端与 CMS** | <img src="https://skillicons.dev/icons?i=html&theme=dark" height="38" alt="HTML5" title="HTML5 — 语义化网页标记标准" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" height="38" alt="CSS3" title="CSS3 — 响应式布局与现代样式" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="38" alt="JavaScript" title="JavaScript — ESNext 与前端交互逻辑" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="38" alt="TypeScript" title="TypeScript — 强类型全栈开发" /> <img src="https://skillicons.dev/icons?i=vue&theme=dark" height="38" alt="Vue 3" title="Vue 3 — 响应式 SPA 与多主题 UI (hoanganh-dev.vercel.app)" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="38" alt="Tailwind CSS" title="Tailwind CSS — 原子化设计系统" /> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="38" alt="Three.js / WebGL" title="Three.js / WebGL — 交互式 3D 网页体验" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="38" alt="Vite" title="Vite — 极速前端构建工具" /> <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="38" alt="Flutter" title="Flutter — 跨平台移动应用开发" /> <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="38" alt="WordPress" title="WordPress — CMS 建站、着陆页与自定义插件" /> |
+| **后端、框架与数据层** | <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" title="PHP — 服务端 Web 开发核心技术" /> <img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="38" alt="Laravel" title="Laravel — 现代 PHP 全栈框架" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" height="38" alt="CodeIgniter 3 & 4" title="CodeIgniter 3 & 4 — HOU 学历查询系统 (CI4) 与免修课程系统 (CI3)" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg" height="38" alt="Phalcon" title="Phalcon — 学习型公民平台 (Công dân học tập)" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" title="C# — 面向对象后端工程开发" /> <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt="ASP.NET Core" title="ASP.NET Core (.NET) — 可扩展企业级 Web API" /> <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="38" alt="NestJS" title="NestJS — MFitHou 开放数据后端服务 (OLP PMNM 2025)" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" title="MySQL — 关系型数据库设计与查询优化" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="38" alt="RESTful APIs / Postman" title="Postman — RESTful API 调试与接口文档" /> |
+| **系统运维、DevOps 与 CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — 跨平台系统运维环境" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — Linux Shell 脚本与自动化运维" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Windows 自动化与运维脚本" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — 规范分支与版本控制管理" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — CI/CD 自动化流水线" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — 边缘与无服务器部署平台" /> |
+| **AI 工作流与自定义工具** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — 主力多语言代码编辑器" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET 与 C# 集成开发环境" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — 开源协作与 MFitHou 团队生态" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — 项目级 AI Agent 工作流编排" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE" title="Antigravity IDE — 自定义主题扩展 (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — 自动化代码质量与安全审计" /> |
+
+<p align="right"><sub>💡 <em>将鼠标悬停在任意图标或徽章上即可查看详细说明 · 同时参与 <a href="https://github.com/MFitHou">MFitHou</a> 团队开发</em></sub></p>
 
 ---
 
-<!-- ======================== 4. 核心工程支柱 ======================== -->
+<!-- ======================== 4. 全账号 GitHub 数据统计 ======================== -->
 
-## `02 //` 跨生态系统核心工程方向
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[01]</code> 生产级与高校业务 Web 系统</h3>
-      <p>
-        横跨 PHP、.NET 与现代 JS 技术栈构建端到端全栈平台 — 包括
-        <strong>HOU 学历与证书查询系统</strong>（<em>CodeIgniter 4 Full-Stack</em>）、
-        <strong>学习型公民平台 / Công dân học tập</strong>（<em>Phalcon</em>）、
-        <strong>HOU 免修课程审核系统 / Xét miễn môn</strong>（<em>CodeIgniter 3</em>），以及
-        <strong>Laravel</strong>、<strong>WordPress</strong> 与 <strong>ASP.NET Core</strong> 业务门户。
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[02]</code> 开放数据平台与团队协作工程</h3>
-      <p>
-        深度参与 <a href="https://github.com/MFitHou"><strong>MFitHou</strong></a>（河内开放大学信息技术学院）团队项目，
-        使用 <strong>NestJS</strong>、<strong>TypeScript</strong> 与现代解耦架构协作研发
-        面向数字化转型的开放关联数据服务与 API（<em>OLP PMNM 2025</em>）。
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[03]</code> 跨平台移动开发与创意交互 UI</h3>
-      <p>
-        使用 <strong>Flutter</strong> 构建跨平台移动应用，结合 <strong>Three.js / WebGL</strong>
-        打造 3D 交互体验与多风格开发者平台（如 <a href="https://hoanganh-dev.vercel.app/">hoanganh-dev.vercel.app</a>），
-        覆盖 <strong>HTML5</strong>、<strong>CSS3</strong>、<strong>JavaScript</strong>、
-        <strong>TypeScript</strong>、<strong>Vue 3</strong> 与 <strong>Tailwind CSS</strong>。
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[04]</code> 系统运维与 AI Agent 工具链</h3>
-      <p>
-        涵盖 <strong>Windows + WSL2 Linux</strong> 环境自动化、<strong>PowerShell / Bash</strong>
-        运维脚本、<strong>GitHub Actions</strong> 与 <strong>Vercel</strong> CI/CD 流水线，以及基于
-        <code>SKILL.md</code> 的 AI 工作流、<code>antigravity-custom-theme-skill</code> 与
-        <strong>DevSecOps</strong> 安全审计。
-      </p>
-    </td>
-  </tr>
-</table>
-
-> 欢迎浏览 [GitHub 主页](https://github.com/VuHoangAnh2110) 下方的 **Pinned Repositories** 以及 [MFitHou](https://github.com/MFitHou) 组织，查看更多涵盖高校业务系统、开放数据 API、移动应用与开发工具链的源码。
-
----
-
-<!-- ======================== 5. 全账号 GitHub 数据统计 ======================== -->
-
-## `03 //` 全账号 GitHub 数据统计
+## `02 //` 全账号 GitHub 数据统计
 
 <div align="center">
 
@@ -202,9 +147,9 @@ vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=zh-CN
 
 ---
 
-<!-- ======================== 6. 贡献贪吃蛇动画 & 页脚 ======================== -->
+<!-- ======================== 5. 贡献贪吃蛇动画 & 页脚 ======================== -->
 
-## `04 //` 贡献图遥测 (Contribution Telemetry)
+## `03 //` 贡献图遥测 (Contribution Telemetry)
 
 <div align="center">
 

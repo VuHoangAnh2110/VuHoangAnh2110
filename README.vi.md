@@ -50,102 +50,45 @@
 
 ---
 
-<!-- ======================== 2. HỒ SƠ HỆ THỐNG TƯƠNG TÁC ======================== -->
+<!-- ======================== 2. THÔNG SỐ HỆ THỐNG ======================== -->
 
 ## `>_` Thông số Hệ thống · `whoami.sh`
 
-```bash
-vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=vi
+```text
+vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=vi
 
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  THÔNG SỐ HỆ THỐNG // VUHOANGANH2110.DEV                                     │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  DANH TÍNH     │  Vũ Hoàng Anh (@VuHoangAnh2110) — Hà Nội, Việt Nam [He/Him] │
-│  VAI TRÒ       │  System Operations @ FPT Software Academy (FSPA)            │
-│  TỔ CHỨC       │  Thành viên @ MFitHou (FIT-HOU) & Hệ thống Web Nội bộ HOU   │
-│  TRỌNG TÂM     │  Web & Mobile Full-Stack · Nền tảng Web Nghiệp vụ (HOU)     │
-│                │  Vận hành Hệ thống & Cloud · UI Sáng tạo & Công cụ AI Agent │
-│  CÔNG NGHỆ     │  PHP (Laravel, CI3/4, Phalcon) · ASP.NET Core · NestJS      │
-│                │  Vue 3 · TypeScript · Flutter · WordPress · MySQL           │
-│  MÔI TRƯỜNG    │  Windows + WSL2 · PowerShell · VS Code · Visual Studio      │
-│                │  Antigravity IDE                                            │
-│  TRIẾT LÝ      │  Lịch sử Git sạch, kiến trúc mô-đun và tối ưu hiệu năng     │
-│  CHÂM NGÔN     │  Biến cà phê thành code — dữ liệu là năng lượng thời đại số │
-│  TRẠNG THÁI    │  [●] ONLINE — Phát triển Web, Mobile, Ops & Dữ liệu mở      │
-└──────────────────────────────────────────────────────────────────────────────┘
+   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
+   ║ \\    //  ||   || ║   ────────────────────────────────────────────────────────────────────────────────────────
+   ║  \\  //   ||===|| ║   DANH TÍNH     : Vũ Hoàng Anh (@VuHoangAnh2110) — Hà Nội, Việt Nam [He/Him]
+   ║   \\//    ||   || ║   VAI TRÒ       : System Operations @ FPT Software Academy (FSPA)
+   ╠═══════════════════╣   TỔ CHỨC       : MFitHou (FIT-HOU · NestJS & Dữ liệu mở liên kết — OLP PMNM 2025)
+   ║   //\\    2 1 1 0 ║   DỰ ÁN THỰC TẾ : Tra cứu Văn bằng HOU (CI4) · Công dân học tập (Phalcon) · Miễn môn (CI3)
+   ║  //==\\   ─────── ║   TRỌNG TÂM     : Web & Mobile Full-Stack · Vận hành Hệ thống & Cloud · UI Sáng tạo & AI
+   ║ //    \\  SYS.OPS ║   MÔI TRƯỜNG    : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
+   ╚═══════════════════╝   TRIẾT LÝ      : Lịch sử Git sạch, kiến trúc mô-đun và tối ưu hiệu năng thực tế
+   [ONLINE]  VHA // 2110   CHÂM NGÔN     : Biến cà phê thành code — dữ liệu là nguồn năng lượng mới thời đại số
 ```
 
 ---
 
 <!-- ======================== 3. MA TRẬN CÔNG NGHỆ & CÔNG CỤ ======================== -->
 
-## `01 //` Ma trận Công nghệ & Công cụ Toàn diện
+## `01 //` Ma trận Công nghệ & Công cụ
 
-| Phân lớp / Lĩnh vực                 | Công nghệ cốt lõi & Hệ sinh thái                                                                                                                                                                                                                                                                               |
-| :---------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Frontend, Mobile & CMS**          | <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,tailwind,threejs,vite,flutter,wordpress&theme=dark" height="36" alt="Biểu tượng Frontend, Mobile và CMS" /><br />`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `Vue 3` · `Tailwind CSS` · `Three.js / WebGL` · `Vite` · `Flutter` · `WordPress` |
-| **Backend, Framework & Dữ liệu**    | <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,nestjs,mysql,postman&theme=dark" height="36" alt="Biểu tượng Backend, Framework và Dữ liệu" /><br />`PHP` · `Laravel` · `CodeIgniter 3 & 4` · `Phalcon` · `C#` · `ASP.NET Core` · `NestJS` · `MySQL` · `RESTful APIs`                           |
-| **Vận hành Hệ thống, DevOps & CLI** | <img src="https://skillicons.dev/icons?i=linux,bash,powershell,git,githubactions,vercel&theme=dark" height="36" alt="Biểu tượng System Ops và DevOps" /><br />`Linux (WSL2)` · `Bash` · `PowerShell` · `Git` · `GitHub Actions` · `Vercel`                                                                     |
-| **Quy trình AI & Công cụ tùy biến** | <img src="https://skillicons.dev/icons?i=vscode,visualstudio,md,github&theme=dark" height="36" alt="Biểu tượng AI Workflow và IDE Tooling" /><br />`Agent Skills (SKILL.md)` · `Tùy biến Theme IDE (antigravity-custom-theme-skill)` · `DevSecOps & Kiểm toán Bảo mật` · `Antigravity IDE`                     |
+| Phân lớp / Lĩnh vực | Hệ sinh thái Công nghệ |
+| :--- | :--- |
+| **Frontend, Mobile & CMS** | <img src="https://skillicons.dev/icons?i=html&theme=dark" height="38" alt="HTML5" title="HTML5 — Cấu trúc Web chuẩn ngữ nghĩa" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" height="38" alt="CSS3" title="CSS3 — Giao diện đáp ứng & tạo kiểu hiện đại" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="38" alt="JavaScript" title="JavaScript — ESNext & xử lý tương tác Web" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="38" alt="TypeScript" title="TypeScript — Phát triển Full-Stack kiểm soát kiểu chặt" /> <img src="https://skillicons.dev/icons?i=vue&theme=dark" height="38" alt="Vue 3" title="Vue 3 — SPA & giao diện đa chủ đề (hoanganh-dev.vercel.app)" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="38" alt="Tailwind CSS" title="Tailwind CSS — Hệ thống thiết kế Utility-First" /> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="38" alt="Three.js / WebGL" title="Three.js / WebGL — Trải nghiệm Web 3D tương tác" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="38" alt="Vite" title="Vite — Công cụ build Frontend tốc độ cao" /> <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="38" alt="Flutter" title="Flutter — Ứng dụng di động đa nền tảng" /> <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="38" alt="WordPress" title="WordPress — CMS, Landing Page & Plugin tùy biến" /> |
+| **Backend, Framework & Dữ liệu** | <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" title="PHP — Lập trình Web phía máy chủ" /> <img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="38" alt="Laravel" title="Laravel — PHP Framework hiện đại" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" height="38" alt="CodeIgniter 3 & 4" title="CodeIgniter 3 & 4 — Tra cứu Văn bằng HOU (CI4) & Xét miễn môn HOU (CI3)" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg" height="38" alt="Phalcon" title="Phalcon — Nền tảng Công dân Học tập" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" title="C# — Lập trình Backend hướng đối tượng" /> <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt="ASP.NET Core" title="ASP.NET Core (.NET) — Web API & ứng dụng doanh nghiệp" /> <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="38" alt="NestJS" title="NestJS — Backend Dữ liệu mở tại MFitHou (OLP PMNM 2025)" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" title="MySQL — Thiết kế & tối ưu cơ sở dữ liệu quan hệ" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="38" alt="RESTful APIs / Postman" title="Postman — Kiểm thử & tài liệu hóa RESTful API" /> |
+| **Vận hành Hệ thống, DevOps & CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — Môi trường vận hành hệ thống đa nền tảng" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — Viết script & tự động hóa trên Linux" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Tự động hóa & công cụ vận hành Windows" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — Quản lý phiên bản & lịch sử nhánh sạch" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — Tự động hóa quy trình CI/CD" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — Triển khai Edge & Serverless" /> |
+| **Quy trình AI & Công cụ tùy biến** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — Trình soạn thảo mã nguồn đa ngôn ngữ chính" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — IDE phát triển .NET & C#" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — Cộng tác mã nguồn mở & nhóm dự án MFitHou" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — Quy trình tự động hóa AI Agent theo dự án" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE" title="Antigravity IDE — Tùy biến giao diện (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — Tự động kiểm tra chất lượng & bảo mật mã nguồn" /> |
 
----
-
-<!-- ======================== 4. CÁC TRỤ CỘT KỸ THUẬT ======================== -->
-
-## `02 //` Những gì tôi xây dựng xuyên suốt Hệ sinh thái
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[01]</code> Hệ thống Web Nghiệp vụ &amp; Triển khai Thực tế</h3>
-      <p>
-        Phát triển các nền tảng full-stack đa công nghệ từ PHP, .NET đến JS hiện đại —
-        tiêu biểu như <strong>Tra cứu Văn bằng Chứng chỉ HOU</strong> (<em>CodeIgniter 4 Full-Stack</em>),
-        <strong>Công dân Học tập</strong> (<em>Phalcon</em>),
-        <strong>Xét miễn môn HOU</strong> (<em>CodeIgniter 3</em>), cùng các cổng thông tin
-        <strong>Laravel</strong>, <strong>WordPress</strong> và <strong>ASP.NET Core</strong>.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[02]</code> Nền tảng Dữ liệu mở &amp; Dự án Nhóm</h3>
-      <p>
-        Thành viên đóng góp tại tổ chức <a href="https://github.com/MFitHou"><strong>MFitHou</strong></a>
-        (Khoa CNTT — ĐH Mở Hà Nội), phối hợp xây dựng dịch vụ API và ứng dụng dữ liệu mở liên kết
-        phục vụ chuyển đổi số (<em>OLP PMNM 2025</em>) bằng <strong>NestJS</strong>,
-        <strong>TypeScript</strong> và kiến trúc tách biệt hiện đại.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[03]</code> Ứng dụng Mobile Đa nền tảng &amp; UI Sáng tạo</h3>
-      <p>
-        Xây dựng ứng dụng di động đa nền tảng với <strong>Flutter</strong>, không gian web 3D tương tác
-        <strong>Three.js / WebGL</strong> và các nền tảng đa chủ đề (như
-        <a href="https://hoanganh-dev.vercel.app/">hoanganh-dev.vercel.app</a>) trên nền
-        <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>,
-        <strong>TypeScript</strong>, <strong>Vue 3</strong> và <strong>Tailwind CSS</strong>.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[04]</code> Vận hành Hệ thống &amp; Công cụ AI Agent</h3>
-      <p>
-        Tự động hóa vận hành trên <strong>Windows + WSL2 Linux</strong>, bộ script
-        <strong>PowerShell / Bash</strong>, CI/CD với <strong>GitHub Actions</strong> &amp;
-        <strong>Vercel</strong>, kết hợp xây dựng workflow AI Agent (<code>SKILL.md</code>),
-        <code>antigravity-custom-theme-skill</code> và kiểm toán bảo mật <strong>DevSecOps</strong>.
-      </p>
-    </td>
-  </tr>
-</table>
-
-> **Khám phá mục Pinned Repositories** trên [trang hồ sơ GitHub](https://github.com/VuHoangAnh2110) và tổ chức [MFitHou](https://github.com/MFitHou) để xem mã nguồn thực tế từ hệ thống web nghiệp vụ, API dữ liệu mở, ứng dụng mobile đến công cụ lập trình.
+<p align="right"><sub>💡 <em>Di chuột vào từng biểu tượng hoặc badge để xem chi tiết · Đồng đóng góp tại <a href="https://github.com/MFitHou">MFitHou</a></em></sub></p>
 
 ---
 
-<!-- ======================== 5. THỐNG KÊ GITHUB TOÀN TÀI KHOẢN ======================== -->
+<!-- ======================== 4. THỐNG KÊ GITHUB TOÀN TÀI KHOẢN ======================== -->
 
-## `03 //` Thống kê GitHub Toàn tài khoản
+## `02 //` Thống kê GitHub Toàn tài khoản
 
 <div align="center">
 
@@ -204,9 +147,9 @@ vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=vi
 
 ---
 
-<!-- ======================== 6. ANIMATION RẮN ĐÓNG GÓP & FOOTER ======================== -->
+<!-- ======================== 5. ANIMATION RẮN ĐÓNG GÓP & FOOTER ======================== -->
 
-## `04 //` Biểu đồ Đóng góp (Contribution Telemetry)
+## `03 //` Biểu đồ Đóng góp (Contribution Telemetry)
 
 <div align="center">
 

@@ -54,98 +54,41 @@
 
 ## `>_` System Spec · `whoami.sh`
 
-```bash
-vuhoanganh@cyber-hud:~$ ./whoami.sh --profile
+```text
+vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch
 
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  SYSTEM TELEMETRY // VUHOANGANH2110.DEV                                      │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  IDENTITY      │  Vũ Hoàng Anh (@VuHoangAnh2110) — Hanoi, Vietnam [He/Him]   │
-│  CURRENT ROLE  │  System Operations @ FPT Software Academy (FSPA)            │
-│  ORGANIZATIONS │  Contributor @ MFitHou (FIT-HOU) & Institutional Web Apps   │
-│  CORE FOCUS    │  Full-Stack Web & Mobile · Institutional Platforms (HOU)    │
-│                │  System & Cloud Operations · Creative UI & AI Tooling       │
-│  STACK BREADTH │  PHP (Laravel, CI3/4, Phalcon) · ASP.NET Core · NestJS      │
-│                │  Vue 3 · TypeScript · Flutter · WordPress · MySQL           │
-│  ENVIRONMENT   │  Windows + WSL2 · PowerShell · VS Code · Visual Studio      │
-│                │  Antigravity IDE                                            │
-│  PHILOSOPHY    │  Clean Git histories, modular architecture & performance    │
-│  MOTTO         │  Turning coffee into code — data is the new digital energy  │
-│  STATUS        │  [●] ONLINE — Building across web, mobile, ops & open data  │
-└──────────────────────────────────────────────────────────────────────────────┘
+   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
+   ║ \\    //  ||   || ║   ───────────────────────────────────────────────────────────────────────────────────────
+   ║  \\  //   ||===|| ║   IDENTITY      : Vũ Hoàng Anh (@VuHoangAnh2110) — Hanoi, Vietnam [He/Him]
+   ║   \\//    ||   || ║   CURRENT ROLE  : System Operations @ FPT Software Academy (FSPA)
+   ╠═══════════════════╣   ORGANIZATIONS : MFitHou (FIT-HOU · NestJS & Open Linked Data — OLP PMNM 2025)
+   ║   //\\    2 1 1 0 ║   REAL SYSTEMS  : HOU Diploma (CI4) · Learning Citizen (Phalcon) · Course Exemption (CI3)
+   ║  //==\\   ─────── ║   CORE FOCUS    : Full-Stack Web & Mobile · System & Cloud Ops · Creative UI & AI Tooling
+   ║ //    \\  SYS.OPS ║   ENVIRONMENT   : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
+   ╚═══════════════════╝   PHILOSOPHY    : Clean Git histories, modular architecture & performance-conscious craft
+   [ONLINE]  VHA // 2110   MOTTO         : Turning coffee into code — data is the new energy of the digital world
 ```
 
 ---
 
 <!-- ======================== 3. TECH STACK & TOOLING MATRIX ======================== -->
 
-## `01 //` Holistic Tech Stack & Tooling Matrix
+## `01 //` Tech Stack & Tooling Matrix
 
-| Layer / Domain | Core Technologies & Ecosystem |
+| Layer / Domain | Stack & Ecosystem |
 | :--- | :--- |
-| **Frontend, Mobile & CMS** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,tailwind,threejs,vite,flutter,wordpress&theme=dark" height="36" alt="Frontend, Mobile and CMS icons" /><br />`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `Vue 3` · `Tailwind CSS` · `Three.js / WebGL` · `Vite` · `Flutter` · `WordPress` |
-| **Backend, Frameworks & Data** | <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,nestjs,mysql,postman&theme=dark" height="36" alt="Backend, Frameworks and Data icons" /><br />`PHP` · `Laravel` · `CodeIgniter 3 & 4` · `Phalcon` · `C#` · `ASP.NET Core` · `NestJS` · `MySQL` · `RESTful APIs` |
-| **System Ops, DevOps & CLI** | <img src="https://skillicons.dev/icons?i=linux,bash,powershell,git,githubactions,vercel&theme=dark" height="36" alt="System Ops and DevOps icons" /><br />`Linux (WSL2)` · `Bash` · `PowerShell` · `Git` · `GitHub Actions` · `Vercel` |
-| **AI Workflows & Custom Tooling** | <img src="https://skillicons.dev/icons?i=vscode,visualstudio,md,github&theme=dark" height="36" alt="AI Workflow and IDE Tooling icons" /><br />`Agent Skills (SKILL.md)` · `IDE Theme Customization (antigravity-custom-theme-skill)` · `DevSecOps & Security Auditing` · `Antigravity IDE` |
+| **Frontend, Mobile & CMS** | <img src="https://skillicons.dev/icons?i=html&theme=dark" height="38" alt="HTML5" title="HTML5 — Semantic Web Markup" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" height="38" alt="CSS3" title="CSS3 — Responsive Styling & Layouts" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="38" alt="JavaScript" title="JavaScript — ESNext & Web Interactivity" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="38" alt="TypeScript" title="TypeScript — Type-Safe Full-Stack Development" /> <img src="https://skillicons.dev/icons?i=vue&theme=dark" height="38" alt="Vue 3" title="Vue 3 — Reactive SPA & Multi-Theme UI (hoanganh-dev.vercel.app)" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="38" alt="Tailwind CSS" title="Tailwind CSS — Utility-First Design Systems" /> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="38" alt="Three.js / WebGL" title="Three.js / WebGL — Interactive 3D Web Experiences" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="38" alt="Vite" title="Vite — Next-Gen Frontend Build Tooling" /> <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="38" alt="Flutter" title="Flutter — Cross-Platform Mobile Applications" /> <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="38" alt="WordPress" title="WordPress — CMS, Landing Pages & Custom Plugins" /> |
+| **Backend, Frameworks & Data** | <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" title="PHP — Server-Side Web Engineering" /> <img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="38" alt="Laravel" title="Laravel — Modern PHP Full-Stack Framework" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" height="38" alt="CodeIgniter 3 & 4" title="CodeIgniter 3 & 4 — HOU Diploma Lookup (CI4) & Course Exemption (CI3)" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg" height="38" alt="Phalcon" title="Phalcon — Learning Citizen Platform (Công dân học tập)" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" title="C# — Object-Oriented Backend Engineering" /> <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt="ASP.NET Core" title="ASP.NET Core (.NET) — Scalable Web APIs & Enterprise Apps" /> <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="38" alt="NestJS" title="NestJS — MFitHou Open-Data Backend (OLP PMNM 2025)" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" title="MySQL — Relational Database Design & Optimization" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="38" alt="RESTful APIs / Postman" title="Postman — RESTful API Testing & Documentation" /> |
+| **System Ops, DevOps & CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — Cross-Platform System Operations" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — Linux Shell Scripting & Automation" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Windows Automation & Ops Tooling" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — Clean Branching & Version Control" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — CI/CD & Workflow Automation" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — Edge & Serverless Deployments" /> |
+| **AI Workflows & Custom Tooling** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — Primary Polyglot Code Editor" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET & C# Engineering IDE" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — Open-Source & Team Collaboration (MFitHou)" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — Project-Scoped AI Agent Workflows" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE & Theme Skill" title="Antigravity IDE — Custom Theme Customization (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — Automated Code Quality & Security Auditing" /> |
+
+<p align="right"><sub>💡 <em>Hover over any icon or badge to view details &amp; project context · Also contributing at <a href="https://github.com/MFitHou">MFitHou</a></em></sub></p>
 
 ---
 
-<!-- ======================== 4. ENGINEERING PILLARS ======================== -->
+<!-- ======================== 4. ACCOUNT-WIDE GITHUB ANALYTICS ======================== -->
 
-## `02 //` What I Build Across My Ecosystem
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[01]</code> Production &amp; Institutional Web Systems</h3>
-      <p>
-        End-to-end full-stack platforms spanning PHP, .NET, and modern JS ecosystems —
-        including <strong>HOU Diploma &amp; Certificate Lookup</strong> (<em>CodeIgniter 4 Full-Stack</em>),
-        <strong>Learning Citizen / Công dân học tập</strong> (<em>Phalcon</em>),
-        <strong>HOU Course Exemption / Xét miễn môn</strong> (<em>CodeIgniter 3</em>),
-        plus <strong>Laravel</strong>, <strong>WordPress</strong>, and <strong>ASP.NET Core</strong> portals.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[02]</code> Open-Data Platforms &amp; Team Engineering</h3>
-      <p>
-        Active contributor at <a href="https://github.com/MFitHou"><strong>MFitHou</strong></a>
-        (FIT — Hanoi Open University), collaborating on open linked-data services and APIs
-        for digital transformation (<em>OLP PMNM 2025</em>) using <strong>NestJS</strong>,
-        <strong>TypeScript</strong>, and modern decoupled architectures.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[03]</code> Cross-Platform Mobile &amp; Creative UI</h3>
-      <p>
-        Cross-platform mobile apps with <strong>Flutter</strong>, interactive
-        <strong>Three.js / WebGL</strong> 3D web experiences, and multi-theme developer hubs
-        (such as <a href="https://hoanganh-dev.vercel.app/">hoanganh-dev.vercel.app</a>)
-        crafted with <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>,
-        <strong>TypeScript</strong>, <strong>Vue 3</strong>, and <strong>Tailwind CSS</strong>.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[04]</code> System Operations &amp; AI Agent Tooling</h3>
-      <p>
-        Operational engineering across <strong>Windows + WSL2 Linux</strong>,
-        <strong>PowerShell / Bash</strong> automation, <strong>GitHub Actions</strong> &amp;
-        <strong>Vercel</strong> CI/CD pipelines, alongside <code>SKILL.md</code> AI agent
-        workflows, <code>antigravity-custom-theme-skill</code>, and <strong>DevSecOps</strong> auditing.
-      </p>
-    </td>
-  </tr>
-</table>
-
-> **Explore the Pinned Repositories below** and organizations like [MFitHou](https://github.com/MFitHou) for source code spanning institutional web systems, open-data APIs, mobile apps, and developer tooling.
-
----
-
-<!-- ======================== 5. ACCOUNT-WIDE GITHUB ANALYTICS ======================== -->
-
-## `03 //` Account-Wide GitHub Analytics
+## `02 //` Account-Wide GitHub Analytics
 
 <div align="center">
 
@@ -204,9 +147,9 @@ vuhoanganh@cyber-hud:~$ ./whoami.sh --profile
 
 ---
 
-<!-- ======================== 6. CONTRIBUTION SNAKE & FOOTER ======================== -->
+<!-- ======================== 5. CONTRIBUTION SNAKE & FOOTER ======================== -->
 
-## `04 //` Contribution Telemetry
+## `03 //` Contribution Telemetry
 
 <div align="center">
 

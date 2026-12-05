@@ -54,25 +54,19 @@
 
 ## `>_` システムスペック · `whoami.sh`
 
-```bash
-vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=ja
+```text
+vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=ja
 
-╭──────────────────────────────────────────────────────────────────────────
-│  SYSTEM TELEMETRY // VUHOANGANH2110.DEV
-├──────────────────────────────────────────────────────────────────────────
-│  IDENTITY      │  Vũ Hoàng Anh (@VuHoangAnh2110) — ベトナム・ハノイ [He/Him]
-│  CURRENT ROLE  │  System Operations @ FPT Software Academy (FSPA)
-│  ORGANIZATIONS │  MFitHou (FIT-HOU) コントリビューター & 大学向けWebシステム開発
-│  CORE FOCUS    │  フルスタックWeb・モバイル開発 · 業務/教育向けWeb基盤 (HOU)
-│                │  システム・クラウド運用 · クリエイティブUI & AIツール設計
-│  STACK BREADTH │  PHP (Laravel, CI3/4, Phalcon) · ASP.NET Core · NestJS
-│                │  Vue 3 · TypeScript · Flutter · WordPress · MySQL
-│  ENVIRONMENT   │  Windows + WSL2 · PowerShell · VS Code · Visual Studio
-│                │  Antigravity IDE
-│  PHILOSOPHY    │  クリーンなGit履歴、モジュラー設計、パフォーマンス重視の実装
-│  MOTTO         │  コーヒーをコードへ — データはデジタル時代の新たなエネルギー
-│  STATUS        │  [●] ONLINE — Web・モバイル・運用・オープンデータ領域を開発中
-╰──────────────────────────────────────────────────────────────────────────
+   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
+   ║ \\    //  ||   || ║   ───────────────────────────────────────────────────────────────────────────────────────
+   ║  \\  //   ||===|| ║   IDENTITY      : Vũ Hoàng Anh (@VuHoangAnh2110) — ベトナム・ハノイ [He/Him]
+   ║   \\//    ||   || ║   CURRENT ROLE  : System Operations @ FPT Software Academy (FSPA)
+   ╠═══════════════════╣   ORGANIZATIONS : MFitHou (FIT-HOU · NestJS & オープンリンクトデータ — OLP PMNM 2025)
+   ║   //\\    2 1 1 0 ║   REAL SYSTEMS  : HOU 学位照会 (CI4) · 生涯学習市民基盤 (Phalcon) · 単位免除審査 (CI3)
+   ║  //==\\   ─────── ║   CORE FOCUS    : フルスタックWeb・モバイル · システム運用 · クリエイティブUI & AI
+   ║ //    \\  SYS.OPS ║   ENVIRONMENT   : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
+   ╚═══════════════════╝   PHILOSOPHY    : クリーンなGit履歴、モジュラー設計、パフォーマンス重視の実装
+   [ONLINE]  VHA // 2110   MOTTO         : コーヒーをコードへ — データはデジタル時代の新たなエネルギー
 ```
 
 ---
@@ -81,69 +75,20 @@ vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=ja
 
 ## `01 //` 技術スタック & ツールマトリクス
 
-| レイヤー / 領域 | コア技術 & エコシステム |
+| レイヤー / 領域 | 技術エコシステム |
 | :--- | :--- |
-| **フロントエンド・モバイル・CMS** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,tailwind,threejs,vite,flutter,wordpress&theme=dark" height="36" alt="フロントエンド・モバイル・CMSアイコン" /><br />`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `Vue 3` · `Tailwind CSS` · `Three.js / WebGL` · `Vite` · `Flutter` · `WordPress` |
-| **バックエンド・フレームワーク・データ** | <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,nestjs,mysql,postman&theme=dark" height="36" alt="バックエンド・フレームワーク・データアイコン" /><br />`PHP` · `Laravel` · `CodeIgniter 3 & 4` · `Phalcon` · `C#` · `ASP.NET Core` · `NestJS` · `MySQL` · `RESTful APIs` |
-| **システム運用・DevOps・CLI** | <img src="https://skillicons.dev/icons?i=linux,bash,powershell,git,githubactions,vercel&theme=dark" height="36" alt="システム運用・DevOpsアイコン" /><br />`Linux (WSL2)` · `Bash` · `PowerShell` · `Git` · `GitHub Actions` · `Vercel` |
-| **AI ワークフロー & カスタムツール** | <img src="https://skillicons.dev/icons?i=vscode,visualstudio,md,github&theme=dark" height="36" alt="AIワークフロー・IDEツールアイコン" /><br />`Agent Skills (SKILL.md)` · `IDEテーマ拡張 (antigravity-custom-theme-skill)` · `DevSecOps & セキュリティ監査` · `Antigravity IDE` |
+| **フロントエンド・モバイル・CMS** | <img src="https://skillicons.dev/icons?i=html&theme=dark" height="38" alt="HTML5" title="HTML5 — セマンティックWebマークアップ" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" height="38" alt="CSS3" title="CSS3 — レスポンシブ設計 & モダンスタイリング" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="38" alt="JavaScript" title="JavaScript — ESNext & Webインタラクション" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="38" alt="TypeScript" title="TypeScript — 型安全なフルスタック開発" /> <img src="https://skillicons.dev/icons?i=vue&theme=dark" height="38" alt="Vue 3" title="Vue 3 — リアクティブSPA & マルチテーマUI (hoanganh-dev.vercel.app)" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="38" alt="Tailwind CSS" title="Tailwind CSS — ユーティリティファーストUI設計" /> <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="38" alt="Three.js / WebGL" title="Three.js / WebGL — インタラクティブ3D Web表現" /> <img src="https://skillicons.dev/icons?i=vite&theme=dark" height="38" alt="Vite" title="Vite — 高速フロントエンドビルド環境" /> <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="38" alt="Flutter" title="Flutter — クロスプラットフォームモバイル開発" /> <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="38" alt="WordPress" title="WordPress — CMS・LP構築・カスタムプラグイン" /> |
+| **バックエンド・フレームワーク・データ** | <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" title="PHP — サーバーサイドWeb開発" /> <img src="https://skillicons.dev/icons?i=laravel&theme=dark" height="38" alt="Laravel" title="Laravel — モダンPHPフルスタックフレームワーク" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" height="38" alt="CodeIgniter 3 & 4" title="CodeIgniter 3 & 4 — HOU 学位照会 (CI4) & 単位免除システム (CI3)" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phalcon/phalcon-plain.svg" height="38" alt="Phalcon" title="Phalcon — 生涯学習市民プラットフォーム (Công dân học tập)" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" title="C# — オブジェクト指向バックエンド開発" /> <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt="ASP.NET Core" title="ASP.NET Core (.NET) — スケーラブルWeb API & 業務アプリ" /> <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" height="38" alt="NestJS" title="NestJS — MFitHou オープンデータAPI (OLP PMNM 2025)" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" title="MySQL — リレーショナルDB設計・クエリ最適化" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" height="38" alt="RESTful APIs / Postman" title="Postman — REST API テスト & ドキュメント管理" /> |
+| **システム運用・DevOps・CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — クロスプラットフォーム運用環境" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — シェルスクリプト & Linux自動化" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Windows運用自動化スクリプト" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — クリーンなブランチ運用 & バージョン管理" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — CI/CD パイプライン自動化" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — エッジ & サーバーレスデプロイ" /> |
+| **AI ワークフロー & カスタムツール** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — メインのマルチ言語コードエディタ" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET & C# 開発用IDE" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — OSS & チーム開発 (MFitHou)" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — プロジェクト特化型AIエージェントワークフロー" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE" title="Antigravity IDE — カスタムテーマ拡張 (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — コード品質 & セキュリティ監査の自動化" /> |
+
+<p align="right"><sub>💡 <em>各アイコン・バッジにカーソルを合わせると詳細が表示されます · <a href="https://github.com/MFitHou">MFitHou</a> にも参画中</em></sub></p>
 
 ---
 
-<!-- ======================== 4. エンジニアリングの柱 ======================== -->
+<!-- ======================== 4. アカウント全体の GitHub アナリティクス ======================== -->
 
-## `02 //` エコシステム全体で取り組んでいる領域
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[01]</code> 業務・教育機関向け Web システム</h3>
-      <p>
-        PHP・.NET・モダンJSを横断した実運用フルスタック基盤を構築しています。
-        <strong>HOU 学位・証明書照会システム</strong>（<em>CodeIgniter 4 Full-Stack</em>）、
-        <strong>生涯学習市民プラットフォーム / Công dân học tập</strong>（<em>Phalcon</em>）、
-        <strong>HOU 単位免除審査システム / Xét miễn môn</strong>（<em>CodeIgniter 3</em>）をはじめ、
-        <strong>Laravel</strong>・<strong>WordPress</strong>・<strong>ASP.NET Core</strong> 案件を手掛けています。
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[02]</code> オープンデータ基盤 &amp; チーム開発</h3>
-      <p>
-        ハノイオープン大学情報技術学部の組織 <a href="https://github.com/MFitHou"><strong>MFitHou</strong></a>
-        に参画し、デジタル変革向けオープンリンクトデータ基盤（<em>OLP PMNM 2025</em>）を
-        <strong>NestJS</strong>・<strong>TypeScript</strong>・疎結合アーキテクチャで共同開発しています。
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[03]</code> クロスプラットフォーム Mobile &amp; クリエイティブ UI</h3>
-      <p>
-        <strong>Flutter</strong> によるクロスプラットフォームモバイル開発に加え、
-        <strong>Three.js / WebGL</strong> 3D表現やマルチテーマ型ポートフォリオ
-        （<a href="https://hoanganh-dev.vercel.app/">hoanganh-dev.vercel.app</a>）を
-        <strong>HTML5</strong>・<strong>CSS3</strong>・<strong>JavaScript</strong>・<strong>TypeScript</strong>・<strong>Vue 3</strong>・<strong>Tailwind CSS</strong> で構築しています。
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[04]</code> システム運用 &amp; AI エージェントツール</h3>
-      <p>
-        <strong>Windows + WSL2 Linux</strong> 環境の自動化、<strong>PowerShell / Bash</strong>
-        運用スクリプト、<strong>GitHub Actions</strong> &amp; <strong>Vercel</strong> CI/CD、
-        さらに <code>SKILL.md</code> ベースのAIワークフロー、<code>antigravity-custom-theme-skill</code>、
-        <strong>DevSecOps</strong> 監査ツールを開発・運用しています。
-      </p>
-    </td>
-  </tr>
-</table>
-
-> [GitHub プロフィール](https://github.com/VuHoangAnh2110) の **Pinned Repositories** や [MFitHou](https://github.com/MFitHou) から、各種Webシステム・オープンデータAPI・モバイルアプリ・開発ツールのソースコードをご覧いただけます。
-
----
-
-<!-- ======================== 5. アカウント全体の GitHub アナリティクス ======================== -->
-
-## `03 //` アカウント全体の GitHub アナリティクス
+## `02 //` アカウント全体の GitHub アナリティクス
 
 <div align="center">
 
@@ -202,9 +147,9 @@ vuhoanganh@cyber-hud:~$ ./whoami.sh --profile --lang=ja
 
 ---
 
-<!-- ======================== 6. コントリビューション・スネーク & フッター ======================== -->
+<!-- ======================== 5. コントリビューション・スネーク & フッター ======================== -->
 
-## `04 //` コントリビューション・テレメトリ
+## `03 //` コントリビューション・テレメトリ
 
 <div align="center">
 
