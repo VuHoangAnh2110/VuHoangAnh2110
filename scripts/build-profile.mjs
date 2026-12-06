@@ -248,6 +248,14 @@ function main() {
     ? JSON.parse(fs.readFileSync(activityPath, 'utf8'))
     : { updatedAt: new Date().toISOString().slice(0, 10), items: [] };
 
+  const hybridPortraitPath = path.join(ROOT, 'data', 'portrait-hybrid.json');
+  const asciiPortraitPath = path.join(ROOT, 'data', 'portrait-ascii.json');
+  const portrait = fs.existsSync(hybridPortraitPath)
+    ? JSON.parse(fs.readFileSync(hybridPortraitPath, 'utf8'))
+    : fs.existsSync(asciiPortraitPath)
+      ? JSON.parse(fs.readFileSync(asciiPortraitPath, 'utf8'))
+      : null;
+
   const assetsDir = path.join(ROOT, 'assets');
   fs.mkdirSync(assetsDir, { recursive: true });
 
@@ -257,7 +265,7 @@ function main() {
     // 1. Generate Custom Header & Whoami SVGs (dark + light)
     for (const theme of ['dark', 'light']) {
       const headerSvg = renderHeaderSvg({ profile, locale, theme });
-      const whoamiSvg = renderWhoamiSvg({ profile, locale, theme });
+      const whoamiSvg = renderWhoamiSvg({ profile, locale, theme, portrait });
       fs.writeFileSync(
         path.join(assetsDir, `header-${langMeta.code}-${theme}.svg`),
         headerSvg,

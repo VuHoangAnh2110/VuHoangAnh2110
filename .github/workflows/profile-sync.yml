@@ -16,6 +16,7 @@ on:
       - 'config/**'
       - 'i18n/**'
       - 'scripts/**'
+      - 'data/portrait-*.json'
 
 permissions:
   contents: write
