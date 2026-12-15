@@ -1,29 +1,26 @@
+<!-- AUTO-GENERATED FILE: Edit config/profile.json or i18n/vi.json and run: node scripts/build-profile.mjs -->
+
 <div align="center">
 
-<!-- ======================== 1. HEADER BANNER & GIỚI THIỆU ĐỘNG ======================== -->
+<!-- ======================== 1. CUSTOM CYBERPUNK HUD HEADER & INTRO ======================== -->
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E2430,100:0B3B3C&height=210&section=header&text=V%C5%A9%20Ho%C3%A0ng%20Anh&fontSize=46&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=%40VuHoangAnh2110%20%E2%80%A2%20K%E1%BB%B9%20s%C6%B0%20Full-Stack%20%E2%80%A2%20V%E1%BA%ADn%20h%C3%A0nh%20H%E1%BB%87%20th%E1%BB%91ng&descAlignY=62"
-  width="100%"
-  alt="Vũ Hoàng Anh — Banner tiêu đề @VuHoangAnh2110"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-vi-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-vi-light.svg" />
+  <img src="./assets/header-vi-dark.svg" width="100%" alt="Vũ Hoàng Anh — Banner Cyberpunk HUD @VuHoangAnh2110" />
+</picture>
 
-<!-- Thanh chuyển ngôn ngữ HUD -->
+<!-- Language Switcher HUD -->
 <p align="center">
-  <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.vi.md"><img src="https://img.shields.io/badge/%E2%97%8F%20VI-Ti%E1%BA%BFng%20Vi%E1%BB%87t-00F5D4?style=flat-square&labelColor=0D1117" alt="Tiếng Việt (Đang chọn)" /></a>
+  <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.vi.md"><img src="https://img.shields.io/badge/%E2%97%8F%20VI-Ti%E1%BA%BFng%20Vi%E1%BB%87t-00F5D4?style=flat-square&labelColor=0D1117" alt="Tiếng Việt (Active)" /></a>
   <a href="https://github.com/VuHoangAnh2110"><img src="https://img.shields.io/badge/EN-English-161B22?style=flat-square&labelColor=0D1117" alt="English" /></a>
   <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.ja.md"><img src="https://img.shields.io/badge/JA-%E6%97%A5%E6%9C%AC%E8%AA%9E-161B22?style=flat-square&labelColor=0D1117" alt="日本語" /></a>
   <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/ZH-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117" alt="简体中文" /></a>
 </p>
 
 <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=K%E1%BB%B9+s%C6%B0+Web+%26+Mobile+Full-Stack+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);V%E1%BA%ADn+h%C3%A0nh+H%E1%BB%87+th%E1%BB%91ng+%40+FPT+Software+Academy+(FSPA);H%E1%BB%87+th%E1%BB%91ng+Web+Th%E1%BB%B1c+t%E1%BA%BF+(HOU)+%26+D%E1%BB%AF+li%E1%BB%87u+m%E1%BB%9F+%40+MFitHou;UI+S%C3%A1ng+t%E1%BA%A1o%2C+WebGL+%2F+3D+%26+C%C3%B4ng+c%E1%BB%A5+AI+Agent+Workflow"
-    alt="Dòng giới thiệu động"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=K%E1%BB%B9+s%C6%B0+Web+%26+Mobile+Full-Stack+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);V%E1%BA%ADn+h%C3%A0nh+H%E1%BB%87+th%E1%BB%91ng+%40+FPT+Software+Academy+(FSPA);H%E1%BB%87+th%E1%BB%91ng+Web+Th%E1%BB%B1c+t%E1%BA%BF+(HOU)+%26+D%E1%BB%AF+li%E1%BB%87u+m%E1%BB%9F+%40+MFitHou;UI+S%C3%A1ng+t%E1%BA%A1o%2C+WebGL+%2F+3D+%26+C%C3%B4ng+c%E1%BB%A5+AI+Agent+Workflow" alt="Dòng giới thiệu động" />
 </a>
-
-<br />
 
 <p align="center">
   <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
@@ -46,32 +43,32 @@
   </a>
 </p>
 
+<!-- Currently Building / Live Status Pill -->
+<p align="center">
+  <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/HI%E1%BB%86N%20T%E1%BA%A0I-System%20Ops%20%40%20FSPA%20%E2%80%A2%20AI%20Agent%20Tooling%20%26%20D%E1%BB%AF%20li%E1%BB%87u%20m%E1%BB%9F-0D1117?style=flat-square&logo=statuspage&logoColor=4ADE80&labelColor=161B22" alt="Trạng thái và trọng tâm hiện tại" />
+  </a>
+</p>
+
 </div>
 
 ---
 
-<!-- ======================== 2. THÔNG SỐ HỆ THỐNG ======================== -->
+<!-- ======================== 2. CUSTOM NEOFETCH TERMINAL CARD ======================== -->
 
 ## `>_` Thông số Hệ thống · `whoami.sh`
 
-```text
-vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=vi
-
-   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
-   ║ \\    //  ||   || ║   ────────────────────────────────────────────────────────────────────────────────────────
-   ║  \\  //   ||===|| ║   DANH TÍNH     : Vũ Hoàng Anh (@VuHoangAnh2110) — Hà Nội, Việt Nam [He/Him]
-   ║   \\//    ||   || ║   VAI TRÒ       : System Operations @ FPT Software Academy (FSPA)
-   ╠═══════════════════╣   TỔ CHỨC       : MFitHou (FIT-HOU · NestJS & Dữ liệu mở liên kết — OLP PMNM 2025)
-   ║   //\\    2 1 1 0 ║   DỰ ÁN THỰC TẾ : Tra cứu Văn bằng HOU (CI4) · Công dân học tập (Phalcon) · Miễn môn (CI3)
-   ║  //==\\   ─────── ║   TRỌNG TÂM     : Web & Mobile Full-Stack · Vận hành Hệ thống & Cloud · UI Sáng tạo & AI
-   ║ //    \\  SYS.OPS ║   MÔI TRƯỜNG    : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
-   ╚═══════════════════╝   TRIẾT LÝ      : Lịch sử Git sạch, kiến trúc mô-đun và tối ưu hiệu năng thực tế
-   [ONLINE]  VHA // 2110   CHÂM NGÔN     : Biến cà phê thành code — dữ liệu là nguồn năng lượng mới thời đại số
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/whoami-vi-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/whoami-vi-light.svg" />
+    <img src="./assets/whoami-vi-dark.svg" width="100%" alt="Thẻ Thông số Hệ thống Terminal — whoami.sh" />
+  </picture>
+</div>
 
 ---
 
-<!-- ======================== 3. MA TRẬN CÔNG NGHỆ & CÔNG CỤ ======================== -->
+<!-- ======================== 3. TECH STACK & TOOLING MATRIX ======================== -->
 
 ## `01 //` Ma trận Công nghệ & Công cụ
 
@@ -86,7 +83,7 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=vi
 
 ---
 
-<!-- ======================== 4. THỐNG KÊ GITHUB TOÀN TÀI KHOẢN ======================== -->
+<!-- ======================== 4. ACCOUNT-WIDE GITHUB ANALYTICS ======================== -->
 
 ## `02 //` Thống kê GitHub Toàn tài khoản
 
@@ -94,52 +91,23 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=vi
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A"
-    />
-    <img
-      height="172"
-      alt="Thống kê GitHub của Vũ Hoàng Anh"
-      src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A" />
+    <img height="172" alt="Thống kê GitHub của Vũ Hoàng Anh" src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=vi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
   </picture>
   &nbsp;
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E"
-    />
-    <img
-      height="172"
-      alt="Ngôn ngữ lập trình phổ biến nhất toàn tài khoản"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E" />
+    <img height="172" alt="Ngôn ngữ lập trình phổ biến nhất toàn tài khoản" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=vi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E"
-    />
-    <img
-      alt="Chuỗi đóng góp GitHub"
-      src="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E" />
+    <img alt="Chuỗi đóng góp GitHub" src="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=vi&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
   </picture>
 </p>
 
@@ -147,38 +115,51 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=vi
 
 ---
 
-<!-- ======================== 5. ANIMATION RẮN ĐÓNG GÓP & FOOTER ======================== -->
+<!-- ======================== 5. CONTRIBUTION & LIVE TELEMETRY ======================== -->
 
-## `03 //` Biểu đồ Đóng góp (Contribution Telemetry)
+## `03 //` Biểu đồ Đóng góp & Hoạt động Trực tiếp
 
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="Hoạt ảnh rắn ăn lưới đóng góp GitHub"
-    src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg" />
+  <img alt="Hoạt ảnh rắn ăn lưới đóng góp GitHub" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<br />
+</div>
 
-<sub><code>$ exit 0 // Xây dựng bằng kiến trúc sạch, hệ thống mô-đun &amp; thật nhiều cà phê.</code></sub>
+<details>
+  <summary><strong>🧊 Mở Biểu đồ Đóng góp 3D Isometric</strong></summary>
+  <br />
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-green-animate.svg" />
+      <img alt="Biểu đồ đóng góp GitHub dạng 3D Isometric" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" width="100%" />
+    </picture>
+  </div>
+</details>
 
-<br /><br />
+<details>
+  <summary><strong>⚡ Mở Hoạt động GitHub Gần đây (@VuHoangAnh2110)</strong></summary>
+  <br />
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3B3C,50:0E2430,100:0D1117&height=115&section=footer&text=EOF%20%2F%2F%20Bi%E1%BA%BFn%20c%C3%A0%20ph%C3%AA%20th%C3%A0nh%20h%E1%BB%87%20th%E1%BB%91ng%20s%E1%BA%A1ch%20v%C3%A0%20m%C3%B4-%C4%91un%20h%C3%B3a.&fontSize=15&fontColor=00F5D4&fontAlignY=66"
-  width="100%"
-  alt="Banner kết thúc kiểu terminal"
-/>
+| Hoạt động | Repository | Chi tiết | Ngày |
+| :--- | :--- | :--- | :---: |
+| `Cập nhật` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | Config files for my GitHub profile. | `2026-12-05` |
+| `Star` | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | Starred repository | `2026-12-05` |
+| `Cập nhật` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
+| `Cập nhật` | [VuHoangAnh2110/LapTrinhMang](https://github.com/VuHoangAnh2110/LapTrinhMang) | [Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực… | `2025-11-10` |
+| `Cập nhật` | [VuHoangAnh2110/btl_android_nc](https://github.com/VuHoangAnh2110/btl_android_nc) | [Dart] Bài tập lớn môn Lập trình Android nâng cao | `2025-05-07` |
 
+<sub>🔄 Tự động đồng bộ qua GitHub Actions · <code>2026-12-05</code></sub>
+
+</details>
+
+---
+
+<div align="center">
+  <sub><code>$ exit 0 // Xây dựng bằng kiến trúc sạch, hệ thống mô-đun & thật nhiều cà phê.</code></sub><br />
+  <sub><em>Tự động biên dịch qua hệ thống i18n (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>

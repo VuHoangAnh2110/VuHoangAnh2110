@@ -1,0 +1,113 @@
+{
+  "code": "en",
+  "header": {
+    "subtitle": "Full-Stack Engineer • System Operations • Open-Data Builder",
+    "nodeTag": "FULL-STACK · SYS.OPS · OPEN-DATA",
+    "locationTag": "HANOI, VIETNAM",
+    "alt": "Vũ Hoàng Anh — @VuHoangAnh2110 Cyberpunk HUD Header"
+  },
+  "typingLines": [
+    "Full-Stack Web & Mobile Engineer (PHP • .NET • TypeScript • Flutter)",
+    "System Operations @ FPT Software Academy (FSPA)",
+    "Institutional Web Systems (HOU) & Open-Data Builder @ MFitHou",
+    "Creative UI, WebGL / 3D & AI Agent Workflow Tooling"
+  ],
+  "typingAlt": "Dynamic role typing banner",
+  "status": {
+    "badgeLabel": "CURRENTLY",
+    "badgeValue": "System Ops @ FSPA • AI Agent Tooling & Open-Data",
+    "terminalText": "Automating System Ops @ FSPA · Crafting AI Agent Skills & Multi-Theme Web",
+    "alt": "Current status and focus"
+  },
+  "sections": {
+    "whoami": "System Spec · `whoami.sh`",
+    "techStack": "Tech Stack & Tooling Matrix",
+    "analytics": "Account-Wide GitHub Analytics",
+    "telemetry": "Contribution & Live Telemetry"
+  },
+  "whoami": {
+    "alt": "Interactive System Spec Terminal Card — whoami.sh",
+    "onlineLabel": "ONLINE",
+    "rows": [
+      { "key": "IDENTITY", "value": "Vũ Hoàng Anh (@VuHoangAnh2110) — Hanoi, Vietnam [He/Him]" },
+      { "key": "ROLE", "value": "System Operations @ FPT Software Academy (FSPA)" },
+      { "key": "ORG", "value": "MFitHou (FIT-HOU · NestJS & Open Linked Data — OLP PMNM 2025)" },
+      { "key": "SYSTEMS", "value": "HOU Diploma (CI4) · Learning Citizen (Phalcon) · Course Exemption (CI3)" },
+      { "key": "FOCUS", "value": "Full-Stack Web & Mobile · System & Cloud Ops · Creative UI & AI Tooling" },
+      { "key": "ENV", "value": "Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE" },
+      { "key": "PHILOSOPHY", "value": "Clean Git histories, modular architecture & performance-conscious craft" },
+      { "key": "MOTTO", "value": "Turning coffee into code — data is the new energy of the digital world" }
+    ]
+  },
+  "techTable": {
+    "colDomain": "Layer / Domain",
+    "colStack": "Stack & Ecosystem",
+    "domains": {
+      "frontend": "Frontend, Mobile & CMS",
+      "backend": "Backend, Frameworks & Data",
+      "sysops": "System Ops, DevOps & CLI",
+      "tooling": "AI Workflows & Custom Tooling"
+    },
+    "hoverHint": "Hover over any icon or badge for details · Also contributing at",
+    "tooltips": {
+      "html": "HTML5 — Semantic Web Markup",
+      "css": "CSS3 — Responsive Styling & Layouts",
+      "js": "JavaScript — ESNext & Web Interactivity",
+      "ts": "TypeScript — Type-Safe Full-Stack Development",
+      "vue": "Vue 3 — Reactive SPA & Multi-Theme UI (hoanganh-dev.vercel.app)",
+      "tailwind": "Tailwind CSS — Utility-First Design Systems",
+      "threejs": "Three.js / WebGL — Interactive 3D Web Experiences",
+      "vite": "Vite — Next-Gen Frontend Build Tooling",
+      "flutter": "Flutter — Cross-Platform Mobile Applications",
+      "wordpress": "WordPress — CMS, Landing Pages & Custom Plugins",
+      "php": "PHP — Server-Side Web Engineering",
+      "laravel": "Laravel — Modern PHP Full-Stack Framework",
+      "codeigniter": "CodeIgniter 3 & 4 — HOU Diploma Lookup (CI4) & Course Exemption (CI3)",
+      "phalcon": "Phalcon — Learning Citizen Platform (Công dân học tập)",
+      "cs": "C# — Object-Oriented Backend Engineering",
+      "dotnet": "ASP.NET Core (.NET) — Scalable Web APIs & Enterprise Apps",
+      "nestjs": "NestJS — MFitHou Open-Data Backend (OLP PMNM 2025)",
+      "mysql": "MySQL — Relational Database Design & Optimization",
+      "postman": "Postman — RESTful API Testing & Documentation",
+      "linux": "Linux (WSL2) — Cross-Platform System Operations",
+      "bash": "Bash — Linux Shell Scripting & Automation",
+      "powershell": "PowerShell — Windows Automation & Ops Tooling",
+      "git": "Git — Clean Branching & Version Control",
+      "githubactions": "GitHub Actions — CI/CD & Workflow Automation",
+      "vercel": "Vercel — Edge & Serverless Deployments",
+      "vscode": "VS Code — Primary Polyglot Code Editor",
+      "visualstudio": "Visual Studio — .NET & C# Engineering IDE",
+      "github": "GitHub — Open-Source & Team Collaboration (MFitHou)",
+      "skillmd": "Agent Skills (SKILL.md) — Project-Scoped AI Agent Workflows",
+      "antigravity": "Antigravity IDE — Custom Theme Customization (antigravity-custom-theme-skill)",
+      "devsecops": "DevSecOps — Automated Code Quality & Security Auditing"
+    }
+  },
+  "analytics": {
+    "statsAlt": "Vũ Hoàng Anh's GitHub Stats",
+    "langsAlt": "Top Languages across all repositories",
+    "streakAlt": "GitHub Contribution Streak"
+  },
+  "telemetry": {
+    "snakeAlt": "GitHub Contribution Grid Snake Animation",
+    "contrib3dSummary": "Expand 3D Isometric Contribution Calendar",
+    "contrib3dAlt": "3D Isometric GitHub Contribution Graph",
+    "activitySummary": "Expand Live Activity Feed (@VuHoangAnh2110)",
+    "activityHeaders": ["Event", "Repository", "Details", "Date"],
+    "activitySynced": "Auto-synced via GitHub Actions",
+    "eventLabels": {
+      "PushEvent": "Pushed",
+      "PullRequestEvent": "PR",
+      "CreateEvent": "Created",
+      "ReleaseEvent": "Released",
+      "IssuesEvent": "Issue",
+      "ForkEvent": "Forked",
+      "WatchEvent": "Starred",
+      "RepoUpdate": "Updated"
+    }
+  },
+  "footer": {
+    "signoff": "$ exit 0 // Crafted with clean architecture, modular systems & plenty of coffee.",
+    "generatedNote": "Built via i18n profile generator (config/profile.json + scripts/build-profile.mjs)"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "code": "vi",
+  "header": {
+    "subtitle": "Kỹ sư Full-Stack • Vận hành Hệ thống • Dữ liệu mở",
+    "nodeTag": "FULL-STACK · SYS.OPS · OPEN-DATA",
+    "locationTag": "HÀ NỘI, VIỆT NAM",
+    "alt": "Vũ Hoàng Anh — Banner Cyberpunk HUD @VuHoangAnh2110"
+  },
+  "typingLines": [
+    "Kỹ sư Web & Mobile Full-Stack (PHP • .NET • TypeScript • Flutter)",
+    "Vận hành Hệ thống @ FPT Software Academy (FSPA)",
+    "Hệ thống Web Thực tế (HOU) & Dữ liệu mở @ MFitHou",
+    "UI Sáng tạo, WebGL / 3D & Công cụ AI Agent Workflow"
+  ],
+  "typingAlt": "Dòng giới thiệu động",
+  "status": {
+    "badgeLabel": "HIỆN TẠI",
+    "badgeValue": "System Ops @ FSPA • AI Agent Tooling & Dữ liệu mở",
+    "terminalText": "Tự động hóa System Ops @ FSPA · Phát triển AI Agent Skills & Web Đa chủ đề",
+    "alt": "Trạng thái và trọng tâm hiện tại"
+  },
+  "sections": {
+    "whoami": "Thông số Hệ thống · `whoami.sh`",
+    "techStack": "Ma trận Công nghệ & Công cụ",
+    "analytics": "Thống kê GitHub Toàn tài khoản",
+    "telemetry": "Biểu đồ Đóng góp & Hoạt động Trực tiếp"
+  },
+  "whoami": {
+    "alt": "Thẻ Thông số Hệ thống Terminal — whoami.sh",
+    "onlineLabel": "ONLINE",
+    "rows": [
+      { "key": "DANH TÍNH", "value": "Vũ Hoàng Anh (@VuHoangAnh2110) — Hà Nội, Việt Nam [He/Him]" },
+      { "key": "VAI TRÒ", "value": "System Operations @ FPT Software Academy (FSPA)" },
+      { "key": "TỔ CHỨC", "value": "MFitHou (FIT-HOU · NestJS & Dữ liệu mở liên kết — OLP PMNM 2025)" },
+      { "key": "DỰ ÁN", "value": "Tra cứu Văn bằng HOU (CI4) · Công dân học tập (Phalcon) · Miễn môn (CI3)" },
+      { "key": "TRỌNG TÂM", "value": "Web & Mobile Full-Stack · Vận hành Hệ thống & Cloud · UI Sáng tạo & AI" },
+      { "key": "MÔI TRƯỜNG", "value": "Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE" },
+      { "key": "TRIẾT LÝ", "value": "Lịch sử Git sạch, kiến trúc mô-đun và tối ưu hiệu năng thực tế" },
+      { "key": "CHÂM NGÔN", "value": "Biến cà phê thành code — dữ liệu là nguồn năng lượng mới thời đại số" }
+    ]
+  },
+  "techTable": {
+    "colDomain": "Phân lớp / Lĩnh vực",
+    "colStack": "Hệ sinh thái Công nghệ",
+    "domains": {
+      "frontend": "Frontend, Mobile & CMS",
+      "backend": "Backend, Framework & Dữ liệu",
+      "sysops": "Vận hành Hệ thống, DevOps & CLI",
+      "tooling": "Quy trình AI & Công cụ tùy biến"
+    },
+    "hoverHint": "Di chuột vào từng biểu tượng hoặc badge để xem chi tiết · Đồng đóng góp tại",
+    "tooltips": {
+      "html": "HTML5 — Cấu trúc Web chuẩn ngữ nghĩa",
+      "css": "CSS3 — Giao diện đáp ứng & tạo kiểu hiện đại",
+      "js": "JavaScript — ESNext & xử lý tương tác Web",
+      "ts": "TypeScript — Phát triển Full-Stack kiểm soát kiểu chặt",
+      "vue": "Vue 3 — SPA & giao diện đa chủ đề (hoanganh-dev.vercel.app)",
+      "tailwind": "Tailwind CSS — Hệ thống thiết kế Utility-First",
+      "threejs": "Three.js / WebGL — Trải nghiệm Web 3D tương tác",
+      "vite": "Vite — Công cụ build Frontend tốc độ cao",
+      "flutter": "Flutter — Ứng dụng di động đa nền tảng",
+      "wordpress": "WordPress — CMS, Landing Page & Plugin tùy biến",
+      "php": "PHP — Lập trình Web phía máy chủ",
+      "laravel": "Laravel — PHP Framework hiện đại",
+      "codeigniter": "CodeIgniter 3 & 4 — Tra cứu Văn bằng HOU (CI4) & Xét miễn môn HOU (CI3)",
+      "phalcon": "Phalcon — Nền tảng Công dân Học tập",
+      "cs": "C# — Lập trình Backend hướng đối tượng",
+      "dotnet": "ASP.NET Core (.NET) — Web API & ứng dụng doanh nghiệp",
+      "nestjs": "NestJS — Backend Dữ liệu mở tại MFitHou (OLP PMNM 2025)",
+      "mysql": "MySQL — Thiết kế & tối ưu cơ sở dữ liệu quan hệ",
+      "postman": "Postman — Kiểm thử & tài liệu hóa RESTful API",
+      "linux": "Linux (WSL2) — Môi trường vận hành hệ thống đa nền tảng",
+      "bash": "Bash — Viết script & tự động hóa trên Linux",
+      "powershell": "PowerShell — Tự động hóa & công cụ vận hành Windows",
+      "git": "Git — Quản lý phiên bản & lịch sử nhánh sạch",
+      "githubactions": "GitHub Actions — Tự động hóa quy trình CI/CD",
+      "vercel": "Vercel — Triển khai Edge & Serverless",
+      "vscode": "VS Code — Trình soạn thảo mã nguồn đa ngôn ngữ chính",
+      "visualstudio": "Visual Studio — IDE phát triển .NET & C#",
+      "github": "GitHub — Cộng tác mã nguồn mở & nhóm dự án MFitHou",
+      "skillmd": "Agent Skills (SKILL.md) — Quy trình tự động hóa AI Agent theo dự án",
+      "antigravity": "Antigravity IDE — Tùy biến giao diện (antigravity-custom-theme-skill)",
+      "devsecops": "DevSecOps — Tự động kiểm tra chất lượng & bảo mật mã nguồn"
+    }
+  },
+  "analytics": {
+    "statsAlt": "Thống kê GitHub của Vũ Hoàng Anh",
+    "langsAlt": "Ngôn ngữ lập trình phổ biến nhất toàn tài khoản",
+    "streakAlt": "Chuỗi đóng góp GitHub"
+  },
+  "telemetry": {
+    "snakeAlt": "Hoạt ảnh rắn ăn lưới đóng góp GitHub",
+    "contrib3dSummary": "Mở Biểu đồ Đóng góp 3D Isometric",
+    "contrib3dAlt": "Biểu đồ đóng góp GitHub dạng 3D Isometric",
+    "activitySummary": "Mở Hoạt động GitHub Gần đây (@VuHoangAnh2110)",
+    "activityHeaders": ["Hoạt động", "Repository", "Chi tiết", "Ngày"],
+    "activitySynced": "Tự động đồng bộ qua GitHub Actions",
+    "eventLabels": {
+      "PushEvent": "Push",
+      "PullRequestEvent": "PR",
+      "CreateEvent": "Khởi tạo",
+      "ReleaseEvent": "Phát hành",
+      "IssuesEvent": "Issue",
+      "ForkEvent": "Fork",
+      "WatchEvent": "Star",
+      "RepoUpdate": "Cập nhật"
+    }
+  },
+  "footer": {
+    "signoff": "$ exit 0 // Xây dựng bằng kiến trúc sạch, hệ thống mô-đun & thật nhiều cà phê.",
+    "generatedNote": "Tự động biên dịch qua hệ thống i18n (config/profile.json + scripts/build-profile.mjs)"
+  }
+}

@@ -1,29 +1,26 @@
+<!-- AUTO-GENERATED FILE: Edit config/profile.json or i18n/ja.json and run: node scripts/build-profile.mjs -->
+
 <div align="center">
 
-<!-- ======================== 1. ヘッダーバナー & ダイナミック紹介 ======================== -->
+<!-- ======================== 1. CUSTOM CYBERPUNK HUD HEADER & INTRO ======================== -->
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E2430,100:0B3B3C&height=210&section=header&text=V%C5%A9%20Ho%C3%A0ng%20Anh&fontSize=46&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=%40VuHoangAnh2110%20%E2%80%A2%20%E3%83%95%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E9%96%8B%E7%99%BA%20%E2%80%A2%20%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%81%8B%E7%94%A8&descAlignY=62"
-  width="100%"
-  alt="Vũ Hoàng Anh — @VuHoangAnh2110 ヘッダーバナー"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-ja-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-ja-light.svg" />
+  <img src="./assets/header-ja-dark.svg" width="100%" alt="Vũ Hoàng Anh — @VuHoangAnh2110 サイバーパンクHUDヘッダー" />
+</picture>
 
-<!-- 言語切り替え HUD -->
+<!-- Language Switcher HUD -->
 <p align="center">
   <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.vi.md"><img src="https://img.shields.io/badge/VI-Ti%E1%BA%BFng%20Vi%E1%BB%87t-161B22?style=flat-square&labelColor=0D1117" alt="Tiếng Việt" /></a>
   <a href="https://github.com/VuHoangAnh2110"><img src="https://img.shields.io/badge/EN-English-161B22?style=flat-square&labelColor=0D1117" alt="English" /></a>
-  <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E2%97%8F%20JA-%E6%97%A5%E6%9C%AC%E8%AA%9E-00F5D4?style=flat-square&labelColor=0D1117" alt="日本語 (選択中)" /></a>
+  <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E2%97%8F%20JA-%E6%97%A5%E6%9C%AC%E8%AA%9E-00F5D4?style=flat-square&labelColor=0D1117" alt="日本語 (Active)" /></a>
   <a href="https://github.com/VuHoangAnh2110/VuHoangAnh2110/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/ZH-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-161B22?style=flat-square&labelColor=0D1117" alt="简体中文" /></a>
 </p>
 
 <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=%E3%83%95%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AFWeb%E3%83%BB%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E9%96%8B%E7%99%BA+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%81%8B%E7%94%A8+%40+FPT+Software+Academy+(FSPA);%E5%A4%A7%E5%AD%A6%E5%90%91%E3%81%91Web%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0+(HOU)+%26+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E9%96%8B%E7%99%BA+%40+MFitHou;%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96UI%E3%83%BBWebGL+%2F+3D+%26+AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%84%E3%83%BC%E3%83%AB%E8%A8%AD%E8%A8%88"
-    alt="タイピングアニメーション紹介"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=18&duration=3200&pause=1100&color=00F5D4&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=44&lines=%E3%83%95%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AFWeb%E3%83%BB%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E9%96%8B%E7%99%BA+(PHP+%E2%80%A2+.NET+%E2%80%A2+TypeScript+%E2%80%A2+Flutter);%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%81%8B%E7%94%A8+%40+FPT+Software+Academy+(FSPA);%E5%A4%A7%E5%AD%A6%E5%90%91%E3%81%91Web%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0+(HOU)+%26+%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E9%96%8B%E7%99%BA+%40+MFitHou;%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96UI%E3%83%BBWebGL+%2F+3D+%26+AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%84%E3%83%BC%E3%83%AB%E8%A8%AD%E8%A8%88" alt="タイピングアニメーション紹介" />
 </a>
-
-<br />
 
 <p align="center">
   <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
@@ -46,32 +43,32 @@
   </a>
 </p>
 
+<!-- Currently Building / Live Status Pill -->
+<p align="center">
+  <a href="https://hoanganh-dev.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/%E9%80%B2%E8%A1%8C%E4%B8%AD-System%20Ops%20%40%20FSPA%20%E2%80%A2%20AI%E3%83%84%E3%83%BC%E3%83%AB%20%26%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF-0D1117?style=flat-square&logo=statuspage&logoColor=4ADE80&labelColor=161B22" alt="現在のステータスと注力領域" />
+  </a>
+</p>
+
 </div>
 
 ---
 
-<!-- ======================== 2. システムスペック ======================== -->
+<!-- ======================== 2. CUSTOM NEOFETCH TERMINAL CARD ======================== -->
 
 ## `>_` システムスペック · `whoami.sh`
 
-```text
-vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=ja
-
-   ╔═══════════════════╗   VuHoangAnh2110@hoanganh-dev
-   ║ \\    //  ||   || ║   ───────────────────────────────────────────────────────────────────────────────────────
-   ║  \\  //   ||===|| ║   IDENTITY      : Vũ Hoàng Anh (@VuHoangAnh2110) — ベトナム・ハノイ [He/Him]
-   ║   \\//    ||   || ║   CURRENT ROLE  : System Operations @ FPT Software Academy (FSPA)
-   ╠═══════════════════╣   ORGANIZATIONS : MFitHou (FIT-HOU · NestJS & オープンリンクトデータ — OLP PMNM 2025)
-   ║   //\\    2 1 1 0 ║   REAL SYSTEMS  : HOU 学位照会 (CI4) · 生涯学習市民基盤 (Phalcon) · 単位免除審査 (CI3)
-   ║  //==\\   ─────── ║   CORE FOCUS    : フルスタックWeb・モバイル · システム運用 · クリエイティブUI & AI
-   ║ //    \\  SYS.OPS ║   ENVIRONMENT   : Windows + WSL2 · PowerShell · VS Code · Visual Studio · Antigravity IDE
-   ╚═══════════════════╝   PHILOSOPHY    : クリーンなGit履歴、モジュラー設計、パフォーマンス重視の実装
-   [ONLINE]  VHA // 2110   MOTTO         : コーヒーをコードへ — データはデジタル時代の新たなエネルギー
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/whoami-ja-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/whoami-ja-light.svg" />
+    <img src="./assets/whoami-ja-dark.svg" width="100%" alt="システムスペック・ターミナルカード — whoami.sh" />
+  </picture>
+</div>
 
 ---
 
-<!-- ======================== 3. 技術スタック & ツールマトリクス ======================== -->
+<!-- ======================== 3. TECH STACK & TOOLING MATRIX ======================== -->
 
 ## `01 //` 技術スタック & ツールマトリクス
 
@@ -82,11 +79,11 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=ja
 | **システム運用・DevOps・CLI** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="38" alt="Linux (WSL2)" title="Linux (WSL2) — クロスプラットフォーム運用環境" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="38" alt="Bash" title="Bash — シェルスクリプト & Linux自動化" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" height="38" alt="PowerShell" title="PowerShell — Windows運用自動化スクリプト" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="38" alt="Git" title="Git — クリーンなブランチ運用 & バージョン管理" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="38" alt="GitHub Actions" title="GitHub Actions — CI/CD パイプライン自動化" /> <img src="https://skillicons.dev/icons?i=vercel&theme=dark" height="38" alt="Vercel" title="Vercel — エッジ & サーバーレスデプロイ" /> |
 | **AI ワークフロー & カスタムツール** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="38" alt="VS Code" title="VS Code — メインのマルチ言語コードエディタ" /> <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" height="38" alt="Visual Studio" title="Visual Studio — .NET & C# 開発用IDE" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="GitHub & MFitHou" title="GitHub — OSS & チーム開発 (MFitHou)" /> <img src="https://img.shields.io/badge/SKILL.md-242938?style=for-the-badge&logo=markdown&logoColor=00F5D4" height="34" alt="Agent Skills (SKILL.md)" title="Agent Skills (SKILL.md) — プロジェクト特化型AIエージェントワークフロー" /> <img src="https://img.shields.io/badge/Antigravity_IDE-242938?style=for-the-badge&logo=google&logoColor=00F5D4" height="34" alt="Antigravity IDE" title="Antigravity IDE — カスタムテーマ拡張 (antigravity-custom-theme-skill)" /> <img src="https://img.shields.io/badge/DevSecOps-242938?style=for-the-badge&logo=owasp&logoColor=4ADE80" height="34" alt="DevSecOps" title="DevSecOps — コード品質 & セキュリティ監査の自動化" /> |
 
-<p align="right"><sub>💡 <em>各アイコン・バッジにカーソルを合わせると詳細が表示されます · <a href="https://github.com/MFitHou">MFitHou</a> にも参画中</em></sub></p>
+<p align="right"><sub>💡 <em>各アイコン・バッジにカーソルを合わせると詳細が表示されます · 参画組織: <a href="https://github.com/MFitHou">MFitHou</a></em></sub></p>
 
 ---
 
-<!-- ======================== 4. アカウント全体の GitHub アナリティクス ======================== -->
+<!-- ======================== 4. ACCOUNT-WIDE GITHUB ANALYTICS ======================== -->
 
 ## `02 //` アカウント全体の GitHub アナリティクス
 
@@ -94,52 +91,23 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=ja
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A"
-    />
-    <img
-      height="172"
-      alt="Vũ Hoàng Anh の GitHub 統計"
-      src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=0F766E&icon_color=16A34A" />
+    <img height="172" alt="Vũ Hoàng Anh の GitHub 統計" src="https://github-stats-extended.vercel.app/api?username=VuHoangAnh2110&locale=ja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00F5D4&icon_color=4ADE80&text_color=C9D1D9" />
   </picture>
   &nbsp;
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E"
-    />
-    <img
-      height="172"
-      alt="全リポジトリの主要プログラミング言語"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=0F766E" />
+    <img height="172" alt="全リポジトリの主要プログラミング言語" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VuHoangAnh2110&locale=ja&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E"
-    />
-    <img
-      alt="GitHub コントリビューションストリーク"
-      src="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=default&hide_border=true&ring=0F766E&fire=16A34A&currStreakLabel=0F766E" />
+    <img alt="GitHub コントリビューションストリーク" src="https://streak-stats.demolab.com?user=VuHoangAnh2110&locale=ja&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=4ADE80&currStreakLabel=00F5D4&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
   </picture>
 </p>
 
@@ -147,38 +115,51 @@ vuhoanganh@hoanganh-dev:~$ ./whoami.sh --neofetch --lang=ja
 
 ---
 
-<!-- ======================== 5. コントリビューション・スネーク & フッター ======================== -->
+<!-- ======================== 5. CONTRIBUTION & LIVE TELEMETRY ======================== -->
 
-## `03 //` コントリビューション・テレメトリ
+## `03 //` コントリビューション & ライブ活動
 
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub コントリビューショングリッド・スネークアニメーション"
-    src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub コントリビューショングリッド・スネークアニメーション" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<br />
+</div>
 
-<sub><code>$ exit 0 // クリーンな設計、モジュラーなシステム、そしてたっぷりのコーヒーと共に。</code></sub>
+<details>
+  <summary><strong>🧊 3D アイソメトリック・コントリビューションカレンダーを開く</strong></summary>
+  <br />
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-green-animate.svg" />
+      <img alt="3D アイソメトリック GitHub コントリビューショングラフ" src="https://raw.githubusercontent.com/VuHoangAnh2110/VuHoangAnh2110/output/profile-night-green.svg" width="100%" />
+    </picture>
+  </div>
+</details>
 
-<br /><br />
+<details>
+  <summary><strong>⚡ 最新の GitHub ライブ活動を見る (@VuHoangAnh2110)</strong></summary>
+  <br />
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3B3C,50:0E2430,100:0D1117&height=115&section=footer&text=EOF%20%2F%2F%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%A7%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%BC%E3%81%AA%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%80%82&fontSize=15&fontColor=00F5D4&fontAlignY=66"
-  width="100%"
-  alt="ターミナルサインオフ・フッターバナー"
-/>
+| 種別 | リポジトリ | 詳細 | 日付 |
+| :--- | :--- | :--- | :---: |
+| `更新` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | Config files for my GitHub profile. | `2026-12-05` |
+| `Star` | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | Starred repository | `2026-12-05` |
+| `更新` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
+| `更新` | [VuHoangAnh2110/LapTrinhMang](https://github.com/VuHoangAnh2110/LapTrinhMang) | [Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực… | `2025-11-10` |
+| `更新` | [VuHoangAnh2110/btl_android_nc](https://github.com/VuHoangAnh2110/btl_android_nc) | [Dart] Bài tập lớn môn Lập trình Android nâng cao | `2025-05-07` |
 
+<sub>🔄 GitHub Actions により自動同期 · <code>2026-12-05</code></sub>
+
+</details>
+
+---
+
+<div align="center">
+  <sub><code>$ exit 0 // クリーンな設計、モジュラーなシステム、そしてたっぷりのコーヒーと共に。</code></sub><br />
+  <sub><em>i18n ジェネレーターにより自動生成 (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>
