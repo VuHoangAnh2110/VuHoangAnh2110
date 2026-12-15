@@ -1,22 +1,29 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-15",
   "sources": [
     "VuHoangAnh2110"
   ],
   "items": [
     {
-      "type": "RepoUpdate",
+      "type": "PullRequestEvent",
       "repo": "VuHoangAnh2110/VuHoangAnh2110",
       "url": "https://github.com/VuHoangAnh2110/VuHoangAnh2110",
-      "detail": "Config files for my GitHub profile.",
-      "date": "2026-12-05"
+      "detail": "merged: #1",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app",
+      "url": "https://github.com/VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app/issues/7",
+      "detail": "opened: Add search and filtering for bookmarks",
+      "date": "2026-12-13"
     },
     {
       "type": "WatchEvent",
-      "repo": "open-jarvis/OpenJarvis",
-      "url": "https://github.com/open-jarvis/OpenJarvis",
+      "repo": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
       "detail": "Starred repository",
-      "date": "2026-12-05"
+      "date": "2026-12-09"
     },
     {
       "type": "RepoUpdate",
@@ -31,13 +38,6 @@
       "url": "https://github.com/VuHoangAnh2110/LapTrinhMang",
       "detail": "[Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực…",
       "date": "2025-11-10"
-    },
-    {
-      "type": "RepoUpdate",
-      "repo": "VuHoangAnh2110/btl_android_nc",
-      "url": "https://github.com/VuHoangAnh2110/btl_android_nc",
-      "detail": "[Dart] Bài tập lớn môn Lập trình Android nâng cao",
-      "date": "2025-05-07"
     }
   ]
 }

@@ -147,13 +147,13 @@
 
 | Hoạt động | Repository | Chi tiết | Ngày |
 | :--- | :--- | :--- | :---: |
-| `Cập nhật` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | Config files for my GitHub profile. | `2026-12-05` |
-| `Star` | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | Starred repository | `2026-12-05` |
+| `PR` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | merged: #1 | `2026-12-15` |
+| `Issue` | [VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app](https://github.com/VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app/issues/7) | opened: Add search and filtering for bookmarks | `2026-12-13` |
+| `Star` | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Starred repository | `2026-12-09` |
 | `Cập nhật` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
 | `Cập nhật` | [VuHoangAnh2110/LapTrinhMang](https://github.com/VuHoangAnh2110/LapTrinhMang) | [Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực… | `2025-11-10` |
-| `Cập nhật` | [VuHoangAnh2110/btl_android_nc](https://github.com/VuHoangAnh2110/btl_android_nc) | [Dart] Bài tập lớn môn Lập trình Android nâng cao | `2025-05-07` |
 
-<sub>🔄 Tự động đồng bộ qua GitHub Actions · <code>2026-12-05</code></sub>
+<sub>🔄 Tự động đồng bộ qua GitHub Actions · <code>2026-12-15</code></sub>
 
 </details>
 
