@@ -163,3 +163,6 @@
   <sub><code>$ exit 0 // Crafted with clean architecture, modular systems & plenty of coffee.</code></sub><br />
   <sub><em>Built via i18n profile generator (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>
+
+<!-- Hidden aggregate view counter; GitHub image caching can make counts approximate. -->
+<img src="https://komarev.com/ghpvc/?username=VuHoangAnh2110" width="1" height="1" alt="" />
