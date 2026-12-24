@@ -147,7 +147,7 @@
 
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :---: |
-| `PR` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | merged: #1 | `2026-12-15` |
+| `PR` | [VuHoangAnh2110/VuHoangAnh2110](https://github.com/VuHoangAnh2110/VuHoangAnh2110) | merged: #2 | `2026-12-24` |
 | `Issue` | [VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app](https://github.com/VuHoangAnh2110/skills-idea-to-merge-with-the-copilot-app/issues/7) | opened: Add search and filtering for bookmarks | `2026-12-13` |
 | `Starred` | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Starred repository | `2026-12-09` |
 | `Updated` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
