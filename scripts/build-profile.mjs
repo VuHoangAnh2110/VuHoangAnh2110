@@ -238,6 +238,9 @@ ${buildActivityTable(activity, locale)}
   <sub><code>${locale.footer.signoff}</code></sub><br />
   <sub><em>${locale.footer.generatedNote}</em></sub>
 </div>
+
+<!-- Hidden aggregate view counter; GitHub image caching can make counts approximate. -->
+<img src="https://komarev.com/ghpvc/?username=${user}" width="1" height="1" alt="" />
 `;
 }
 

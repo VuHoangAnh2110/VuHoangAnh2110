@@ -163,3 +163,6 @@
   <sub><code>$ exit 0 // 以整洁架构、模块化系统与源源不断的咖啡匠心打造。</code></sub><br />
   <sub><em>通过 i18n 配置生成器自动构建 (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>
+
+<!-- Hidden aggregate view counter; GitHub image caching can make counts approximate. -->
+<img src="https://komarev.com/ghpvc/?username=VuHoangAnh2110" width="1" height="1" alt="" />

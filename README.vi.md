@@ -163,3 +163,6 @@
   <sub><code>$ exit 0 // Xây dựng bằng kiến trúc sạch, hệ thống mô-đun & thật nhiều cà phê.</code></sub><br />
   <sub><em>Tự động biên dịch qua hệ thống i18n (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>
+
+<!-- Hidden aggregate view counter; GitHub image caching can make counts approximate. -->
+<img src="https://komarev.com/ghpvc/?username=VuHoangAnh2110" width="1" height="1" alt="" />

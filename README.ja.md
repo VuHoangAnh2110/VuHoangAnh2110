@@ -163,3 +163,6 @@
   <sub><code>$ exit 0 // クリーンな設計、モジュラーなシステム、そしてたっぷりのコーヒーと共に。</code></sub><br />
   <sub><em>i18n ジェネレーターにより自動生成 (config/profile.json + scripts/build-profile.mjs)</em></sub>
 </div>
+
+<!-- Hidden aggregate view counter; GitHub image caching can make counts approximate. -->
+<img src="https://komarev.com/ghpvc/?username=VuHoangAnh2110" width="1" height="1" alt="" />
