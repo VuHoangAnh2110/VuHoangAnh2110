@@ -153,7 +153,7 @@
 | `更新` | [VuHoangAnh2110/CNPM](https://github.com/VuHoangAnh2110/CNPM) | [C#] Bài tập môn thiết kế phần mềm | `2026-05-10` |
 | `更新` | [VuHoangAnh2110/LapTrinhMang](https://github.com/VuHoangAnh2110/LapTrinhMang) | [Java] Repo học lập trình mạng với java gồm các bài lab và dự án thực… | `2025-11-10` |
 
-<sub>🔄 GitHub Actions により自動同期 · <code>2026-12-24</code></sub>
+<sub>🔄 GitHub Actions により自動同期 · <code>2026-12-25</code></sub>
 
 </details>
 
